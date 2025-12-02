@@ -1,0 +1,2809 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desarrollo CSS - Aplicaciones Web</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <button class="menu-toggle" onclick="toggleSidebar()">☰</button>
+
+    <!-- Sidebar de navegación -->
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-logo">
+            <div class="sidebar-logo-icon">📄</div>
+            <div class="sidebar-title">Proyecto Final del Curso</div>
+        </div>
+
+        <a href="index.html" class="nav-item">Inicio</a>
+
+        <div class="nav-item has-submenu" onclick="toggleSubmenu(this)">
+            I. Introducción al desarrollo web
+        </div>
+        <div class="submenu">
+            <a href="introduccion.html" class="submenu-item">Introducción</a>
+        </div>
+
+        <div class="nav-item has-submenu open" onclick="toggleSubmenu(this)">
+            II. Desarrollo del Front end
+        </div>
+        <div class="submenu open">
+            <a href="html.html" class="submenu-item">HTML</a>
+            <a href="css.html" class="submenu-item">CSS</a>
+            <div class="submenu-level-2">
+                <a href="#desarrollo-css" class="submenu-item-2">Desarrollo CSS</a>
+                <a href="#ejercicios-css" class="submenu-item-2">Ejercicios CSS</a>
+                <a href="#revista" class="submenu-item-2">Revista Digital</a>
+            </div>
+
+        </div>
+
+        <div class="nav-item has-submenu" onclick="toggleSubmenu(this)">
+            III. Desarrollo del Back end
+        </div>
+        <div class="submenu">
+            <a href="javascript.html" class="submenu-item">JavaScript</a>
+            <a href="exposiciones1.html" class="submenu-item">Exposiciones Unidad 3</a>
+        </div>
+
+
+        <div class="nav-item has-submenu" onclick="toggleSubmenu(this)">
+            IV. Publicación de aplicaciones web
+        </div>
+        <div class="submenu">
+            <a href="exposiciones2.html" class="submenu-item">Exposiciones Unidad 4</a>
+        </div>
+
+        <div class="nav-item has-submenu" onclick="toggleSubmenu(this)">
+            V. Proyecto final
+        </div>
+        <div class="submenu">
+            <a href="proyecto-kanban.html" class="submenu-item active">Proyecto Kanban</a>
+            </div>
+
+        <a href="conclusiones.html" class="nav-item">Conclusiones</a>
+
+            
+        </div>
+
+
+    <!-- Contenido principal -->
+    <div class="main-content">
+        <!-- Sección: Desarrollo CSS -->
+        <div id="desarrollo-css" class="content-page">
+            <h2>Desarrollo con CSS</h2>
+
+            <h3>¿Qué es CSS?</h3>
+            <p>
+                <strong>CSS</strong> (<em>Cascading Style Sheets</em> u Hojas de Estilo en Cascada) es el
+                lenguaje utilizado para describir la presentación de documentos HTML. Mientras que HTML define
+                la estructura y el contenido, CSS se encarga de darle estilo: colores, tipografías, espaciado,
+                diseño de layout, animaciones y mucho más.
+            </p>
+            <p>
+                CSS permite separar el contenido de su presentación, lo que facilita el mantenimiento y la
+                actualización de sitios web. Un mismo documento HTML puede tener múltiples estilos CSS aplicados,
+                adaptándose a diferentes dispositivos o preferencias del usuario.
+            </p>
+
+            <div class="topic-box">
+                <h3>Características principales de CSS</h3>
+                <ul>
+                    <li><strong>Selectores:</strong> Permiten apuntar a elementos específicos del HTML</li>
+                    <li><strong>Propiedades:</strong> Definen qué aspecto del elemento se modifica</li>
+                    <li><strong>Valores:</strong> Especifican cómo se aplica la propiedad</li>
+                    <li><strong>Cascada:</strong> Determina qué estilos se aplican cuando hay conflictos</li>
+                    <li><strong>Herencia:</strong> Algunos estilos se heredan de padres a hijos</li>
+                </ul>
+            </div>
+
+            <h3>Formas de aplicar CSS</h3>
+            <div class="topic-box">
+                <h3>1. CSS Inline (en línea)</h3>
+                <p>Se aplica directamente en el elemento HTML usando el atributo <code>style</code>.</p>
+                </code></pre>
+                <div class="code-block">
+                    &lt;p style="color: blue; font-size: 18px;"&gt;Texto azul
+                    &lt;/p&gt;
+                </div>
+            </div>
+
+            <div class="topic-box">
+                <h3>2. CSS Interno (en el documento)</h3>
+                <p>Se define dentro de la etiqueta <code>&lt;style&gt;</code> en el <code>&lt;head&gt;</code>.</p>
+                <div class="code-block">
+                    &lt;head&gt;
+                    &lt;style&gt;
+                    p {
+                    color: blue;
+                    font-size: 18px;
+                    }
+                    &lt;/style&gt;
+                    &lt;/head&gt;
+                </div>
+            </div>
+
+            <div class="topic-box">
+                <h3>3. CSS Externo (archivo separado)</h3>
+                <p>Se vincula un archivo .css externo usando la etiqueta <code>&lt;link&gt;</code>.</p>
+                <div class="code-block">
+                    &lt;head&gt;
+                    &lt;link rel="stylesheet" href="styles.css"&gt;
+                    &lt;/head&gt;
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Sección: Ejercicios CSS -->
+        <div id="ejercicios-css" class="exercises-section">
+            <h2>💻 Ejercicios de CSS</h2>
+            <p style="color: #666; font-size: 16px; margin-bottom: 30px;">
+                Practica tus habilidades de CSS con estos ejercicios. Combina HTML y CSS para crear diseños atractivos.
+            </p>
+
+            <!-- Lista de Ejercicios CSS -->
+            <div class="exercises-list">
+
+                <!-- EJERCICIO 2 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">02</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 2</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/css/html/html2.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 1/Ejercicio2.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 3 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">03</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 3</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/css/html/html3.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 1/Ejercicio3.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 4 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">04</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 4</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/css/html/html4.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 1/ejercicio4.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 5 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">05</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 5</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/css/html/html5.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 1/Ejercicio5.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 6 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">06</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 6</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/css/html/html6.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 1/ejercicio6.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 7 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">07</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 7</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/css/html/html7.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 1/ejercicio7.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 8 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">08</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 8</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/css/html/html8.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 1/ejercicio8.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 9 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">09</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 9</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/css/html/html9.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 1/ejercicio9.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 10 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">10</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 10</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/css/html/html10.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 1/ejercicio10.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 11 - HTML + CSS -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">11</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 11</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-css">CSS</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Pestañas para mostrar las imágenes del código -->
+                            <div class="code-tabs">
+                                <button class="code-tab active" onclick="switchTab(event, 'html-css-11')">📄
+                                    HTML</button>
+                                <button class="code-tab" onclick="switchTab(event, 'css-css-11')">🎨 CSS</button>
+                            </div>
+
+                            <!-- Imagen del código HTML -->
+                            <div id="html-css-11" class="tab-content active">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>📄 Código HTML</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/html/html11.png" alt="Código HTML">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Imagen del código CSS -->
+                            <div id="css-css-11" class="tab-content">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>🎨 Código CSS</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/css/css11.png" alt="Código CSS">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 1/Ejercicio11/ejercicio11.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 12 - HTML + CSS -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">12</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 12</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-css">CSS</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Pestañas para mostrar las imágenes del código -->
+                            <div class="code-tabs">
+                                <button class="code-tab active" onclick="switchTab(event, 'html-css-12')">📄
+                                    HTML</button>
+                                <button class="code-tab" onclick="switchTab(event, 'css-css-12')">🎨 CSS</button>
+                            </div>
+
+                            <!-- Imagen del código HTML -->
+                            <div id="html-css-12" class="tab-content active">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>📄 Código HTML</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/html/html12.png" alt="Código HTML">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Imagen del código CSS -->
+                            <div id="css-css-12" class="tab-content">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>🎨 Código CSS</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/css/css12.png" alt="Código CSS">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 1/Ejercicio12/ejercicio12.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 13 - HTML + CSS -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">13</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 13</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-css">CSS</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Pestañas para mostrar las imágenes del código -->
+                            <div class="code-tabs">
+                                <button class="code-tab active" onclick="switchTab(event, 'html-css-13')">📄
+                                    HTML</button>
+                                <button class="code-tab" onclick="switchTab(event, 'css-css-13')">🎨 CSS</button>
+                            </div>
+
+                            <!-- Imagen del código HTML -->
+                            <div id="html-css-13" class="tab-content active">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>📄 Código HTML</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/html/html13.png" alt="Código HTML">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Imagen del código CSS -->
+                            <div id="css-css-13" class="tab-content">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>🎨 Código CSS</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/css/css13.png" alt="Código CSS">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="action-buttons">
+                                <a href="ejercicios/ejercicio02.html" class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 14 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">14</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 14</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/css/html/html14.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 1/ejercicio14.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 15 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">15</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 15</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/css/html/html15.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 1/ejercicio15.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 16 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">16</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 16</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/css/html/html16.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 1/ejercicio16.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 17 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">17</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 17</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/css/html/html17.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 1/ejercicio17.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 18 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">18</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 18</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/css/html/html18.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 1/ejercicio18.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 19 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">19</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 19</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/css/html/html19.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 1/ejercicio19.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 20 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">20</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 20</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/css/html/html20.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 1/ejercicio20.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 21 - HTML + CSS -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">21</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 21</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-css">CSS</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Pestañas para mostrar las imágenes del código -->
+                            <div class="code-tabs">
+                                <button class="code-tab active" onclick="switchTab(event, 'html-css-21')">📄
+                                    HTML</button>
+                                <button class="code-tab" onclick="switchTab(event, 'css-css-21')">🎨 CSS</button>
+                            </div>
+
+                            <!-- Imagen del código HTML -->
+                            <div id="html-css-21" class="tab-content active">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>📄 Código HTML</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/html/html21.png" alt="Código HTML">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Imagen del código CSS -->
+                            <div id="css-css-21" class="tab-content">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>🎨 Código CSS</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/css/css21.png" alt="Código CSS">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 2/Ejercicio 21/ejercicio21.html"
+                                    class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 22 - HTML + CSS -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">22</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 22</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-css">CSS</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Pestañas para mostrar las imágenes del código -->
+                            <div class="code-tabs">
+                                <button class="code-tab active" onclick="switchTab(event, 'html-css-22')">📄
+                                    HTML</button>
+                                <button class="code-tab" onclick="switchTab(event, 'css-css-22')">🎨 CSS</button>
+                            </div>
+
+                            <!-- Imagen del código HTML -->
+                            <div id="html-css-22" class="tab-content active">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>📄 Código HTML</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/html/html22.png" alt="Código HTML">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Imagen del código CSS -->
+                            <div id="css-css-22" class="tab-content">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>🎨 Código CSS</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/css/css22.png" alt="Código CSS">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 2/Ejercicio 22/ejercicio22.html"
+                                    class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 23 - HTML + CSS -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">23</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 23</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-css">CSS</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Pestañas para mostrar las imágenes del código -->
+                            <div class="code-tabs">
+                                <button class="code-tab active" onclick="switchTab(event, 'html-css-23')">📄
+                                    HTML</button>
+                                <button class="code-tab" onclick="switchTab(event, 'css-css-23')">🎨 CSS</button>
+                            </div>
+
+                            <!-- Imagen del código HTML -->
+                            <div id="html-css-23" class="tab-content active">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>📄 Código HTML</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/html/html23.png" alt="Código HTML">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Imagen del código CSS -->
+                            <div id="css-css-23" class="tab-content">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>🎨 Código CSS</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/css/css23.png" alt="Código CSS">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 2/Ejercicio 23/ejercicio23.html"
+                                    class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 24 - HTML + CSS -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">24</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 24</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-css">CSS</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Pestañas para mostrar las imágenes del código -->
+                            <div class="code-tabs">
+                                <button class="code-tab active" onclick="switchTab(event, 'html-css-24')">📄
+                                    HTML</button>
+                                <button class="code-tab" onclick="switchTab(event, 'css-css-24')">🎨 CSS</button>
+                            </div>
+
+                            <!-- Imagen del código HTML -->
+                            <div id="html-css-24" class="tab-content active">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>📄 Código HTML</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/html/html24.png" alt="Código HTML">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Imagen del código CSS -->
+                            <div id="css-css-24" class="tab-content">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>🎨 Código CSS</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/css/css24.png" alt="Código CSS">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 2/" class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 25 - HTML + CSS -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">25</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 25</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-css">CSS</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Pestañas para mostrar las imágenes del código -->
+                            <div class="code-tabs">
+                                <button class="code-tab active" onclick="switchTab(event, 'html-css-25')">📄
+                                    HTML</button>
+                                <button class="code-tab" onclick="switchTab(event, 'css-css-25')">🎨 CSS</button>
+                            </div>
+
+                            <!-- Imagen del código HTML -->
+                            <div id="html-css-25" class="tab-content active">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>📄 Código HTML</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/html/html25.png" alt="Código HTML">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Imagen del código CSS -->
+                            <div id="css-css-25" class="tab-content">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>🎨 Código CSS</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/css/css25.png" alt="Código CSS">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 2/Ejercicio 25/ejercicio25.html"
+                                    class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 26 - HTML + CSS -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">26</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 26</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-css">CSS</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Pestañas para mostrar las imágenes del código -->
+                            <div class="code-tabs">
+                                <button class="code-tab active" onclick="switchTab(event, 'html-css-26')">📄
+                                    HTML</button>
+                                <button class="code-tab" onclick="switchTab(event, 'css-css-26')">🎨 CSS</button>
+                            </div>
+
+                            <!-- Imagen del código HTML -->
+                            <div id="html-css-26" class="tab-content active">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>📄 Código HTML</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/html/html26.png" alt="Código HTML">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Imagen del código CSS -->
+                            <div id="css-css-26" class="tab-content">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>🎨 Código CSS</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/css/css26.png" alt="Código CSS">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 2/Ejercicio 26/ejercicio26.html"
+                                    class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 27 - HTML + CSS -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">27</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 27</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-css">CSS</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Pestañas para mostrar las imágenes del código -->
+                            <div class="code-tabs">
+                                <button class="code-tab active" onclick="switchTab(event, 'html-css-27')">HTML</button>
+                                <button class="code-tab" onclick="switchTab(event, 'css-css-27')">CSS</button>
+                            </div>
+
+                            <!-- Imagen del código HTML -->
+                            <div id="html-css-27" class="tab-content active">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>Código HTML</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/html/html27.png" alt="Código HTML">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Imagen del código CSS -->
+                            <div id="css-css-27" class="tab-content">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>Código CSS</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/css/css27.png" alt="Código CSS">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 2/Ejercicio 27/ejercicio27.html"
+                                    class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 28 - HTML + CSS -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">28</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 28</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-css">CSS</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Pestañas para mostrar las imágenes del código -->
+                            <div class="code-tabs">
+                                <button class="code-tab active" onclick="switchTab(event, 'html-css-28')">HTML</button>
+                                <button class="code-tab" onclick="switchTab(event, 'css-css-28')">CSS</button>
+                            </div>
+
+                            <!-- Imagen del código HTML -->
+                            <div id="html-css-28" class="tab-content active">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>Código HTML</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/html/html28.png" alt="Código HTML">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Imagen del código CSS -->
+                            <div id="css-css-28" class="tab-content">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>Código CSS</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/css/css28.png" alt="Código CSS">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 2/Ejercicio 28/ejercicio28.html"
+                                    class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 29 - HTML + CSS -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">29</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 29</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-css">CSS</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Pestañas para mostrar las imágenes del código -->
+                            <div class="code-tabs">
+                                <button class="code-tab active" onclick="switchTab(event, 'html-css-29')">HTML</button>
+                                <button class="code-tab" onclick="switchTab(event, 'css-css-29')">CSS</button>
+                            </div>
+
+                            <!-- Imagen del código HTML -->
+                            <div id="html-css-29" class="tab-content active">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>Código HTML</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/html/html29.png" alt="Código HTML">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Imagen del código CSS -->
+                            <div id="css-css-29" class="tab-content">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>Código CSS</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/css/css29.png" alt="Código CSS">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 2/Ejercicio 29/ejercicio29.html"
+                                    class="action-btn btn-execute" target="_blank">
+                                    Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 30 - HTML + CSS -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">30</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 30</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-css">CSS</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+                            <div class="code-tabs">
+                                <button class="code-tab active" onclick="switchTab(event, 'html-css-30')">HTML</button>
+                                <button class="code-tab" onclick="switchTab(event, 'css-css-30')">CSS</button>
+                            </div>
+                            <div id="html-css-30" class="tab-content active">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>Código HTML</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/html/html30.png" alt="Código HTML">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="css-css-30" class="tab-content">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>Código CSS</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/css/css30.png" alt="Código CSS">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 2/Ejercicio 30/ejercicio30.html"
+                                    class="action-btn btn-execute" target="_blank">
+                                    Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 31 - HTML + CSS -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">31</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 31</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-css">CSS</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+                            <div class="code-tabs">
+                                <button class="code-tab active" onclick="switchTab(event, 'html-css-31')">HTML</button>
+                                <button class="code-tab" onclick="switchTab(event, 'css-css-31')">CSS</button>
+                            </div>
+                            <div id="html-css-31" class="tab-content active">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>Código HTML</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/html/html31.png" alt="Código HTML">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="css-css-31" class="tab-content">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>Código CSS</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/css/css31.png" alt="Código CSS">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 2/Ejercicio 31/ejercicio31.html"
+                                    class="action-btn btn-execute" target="_blank">
+                                    Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 32 - HTML + CSS -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">32</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 32</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-css">CSS</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+                            <div class="code-tabs">
+                                <button class="code-tab active" onclick="switchTab(event, 'html-css-32')">HTML</button>
+                                <button class="code-tab" onclick="switchTab(event, 'css-css-32')">CSS</button>
+                            </div>
+                            <div id="html-css-32" class="tab-content active">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>Código HTML</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/html/html32.png" alt="Código HTML">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="css-css-32" class="tab-content">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>Código CSS</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/css/css32.png" alt="Código CSS">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 2/problema32/index.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 33 - HTML + CSS -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">33</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 33</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-css">CSS</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+                            <div class="code-tabs">
+                                <button class="code-tab active" onclick="switchTab(event, 'html-css-33')">HTML</button>
+                                <button class="code-tab" onclick="switchTab(event, 'css-css-33')">CSS</button>
+                            </div>
+                            <div id="html-css-33" class="tab-content active">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>Código HTML</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/html/html33.png" alt="Código HTML">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="css-css-33" class="tab-content">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>Código CSS</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/css/css33.png" alt="Código CSS">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 2/problema33/index.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 34 - HTML + CSS -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">34</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 34</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-css">CSS</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+                            <div class="code-tabs">
+                                <button class="code-tab active" onclick="switchTab(event, 'html-css-34')">HTML</button>
+                                <button class="code-tab" onclick="switchTab(event, 'css-css-34')">CSS</button>
+                            </div>
+                            <div id="html-css-34" class="tab-content active">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>Código HTML</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/html/html34.png" alt="Código HTML">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="css-css-34" class="tab-content">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>Código CSS</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/css/css34.png" alt="Código CSS">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 2/problema34/index.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 35 - HTML + CSS -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">35</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 35</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-css">CSS</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+                            <div class="code-tabs">
+                                <button class="code-tab active" onclick="switchTab(event, 'html-css-35')">HTML</button>
+                                <button class="code-tab" onclick="switchTab(event, 'css-css-35')">CSS</button>
+                            </div>
+                            <div id="html-css-35" class="tab-content active">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>Código HTML</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/html/html35.png" alt="Código HTML">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="css-css-35" class="tab-content">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>Código CSS</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/css/css35.png" alt="Código CSS">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 2/problema35/index.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 36 - HTML + CSS -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">36</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 36</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-css">CSS</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+                            <div class="code-tabs">
+                                <button class="code-tab active" onclick="switchTab(event, 'html-css-36')">HTML</button>
+                                <button class="code-tab" onclick="switchTab(event, 'css-css-36')">CSS</button>
+                            </div>
+                            <div id="html-css-36" class="tab-content active">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>Código HTML</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/html/html36.png" alt="Código HTML">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="css-css-36" class="tab-content">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>Código CSS</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/css/css36.png" alt="Código CSS">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 2/problema36/index.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 37 - HTML + CSS -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">37</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 37</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-css">CSS</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+                            <div class="code-tabs">
+                                <button class="code-tab active" onclick="switchTab(event, 'html-css-37')">HTML</button>
+                                <button class="code-tab" onclick="switchTab(event, 'css-css-37')">CSS</button>
+                            </div>
+                            <div id="html-css-37" class="tab-content active">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>Código HTML</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/html/html37.png" alt="Código HTML">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="css-css-37" class="tab-content">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>Código CSS</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/css/css37.png" alt="Código CSS">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 2/problema37/index.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 38 - HTML + CSS -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">38</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 38</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-css">CSS</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+                            <div class="code-tabs">
+                                <button class="code-tab active" onclick="switchTab(event, 'html-css-38')">HTML</button>
+                                <button class="code-tab" onclick="switchTab(event, 'css-css-38')">CSS</button>
+                            </div>
+                            <div id="html-css-38" class="tab-content active">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>Código HTML</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/html/html38.png" alt="Código HTML">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="css-css-38" class="tab-content">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>Código CSS</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/css/css38.png" alt="Código CSS">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 2/problema38/index.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 39 - HTML + CSS -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">39</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 39</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-css">CSS</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+                            <div class="code-tabs">
+                                <button class="code-tab active" onclick="switchTab(event, 'html-css-39')">HTML</button>
+                                <button class="code-tab" onclick="switchTab(event, 'css-css-39')">CSS</button>
+                            </div>
+                            <div id="html-css-39" class="tab-content active">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>Código HTML</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/html/html39.png" alt="Código HTML">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="css-css-39" class="tab-content">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>Código CSS</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/css/css39.png" alt="Código CSS">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 2/problema39/index.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 40 - HTML + CSS -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">40</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 40</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-css">CSS</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+                            <div class="code-tabs">
+                                <button class="code-tab active" onclick="switchTab(event, 'html-css-40')">HTML</button>
+                                <button class="code-tab" onclick="switchTab(event, 'css-css-40')">CSS</button>
+                            </div>
+                            <div id="html-css-40" class="tab-content active">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>Código HTML</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/html/html40.png" alt="Código HTML">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="css-css-40" class="tab-content">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>Código CSS</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/css/css40.png" alt="Código CSS">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 2/problema40/index.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 41 - HTML + CSS -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">41</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 41</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-css">CSS</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+                            <div class="code-tabs">
+                                <button class="code-tab active" onclick="switchTab(event, 'html-css-41')">HTML</button>
+                                <button class="code-tab" onclick="switchTab(event, 'css-css-41')">CSS</button>
+                            </div>
+                            <div id="html-css-41" class="tab-content active">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>Código HTML</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/html/html41.png" alt="Código HTML">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="css-css-41" class="tab-content">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <h4>Código CSS</h4>
+                                        <div class="code-image-container">
+                                            <img src="./img/css/css/css41.png" alt="Código CSS">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="action-buttons">
+                                <a href="./ejercicios/css 2/problema41/index.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+<!-- EJERCICIO 45 - HTML + CSS -->
+<div class="exercise-item">
+    <div class="exercise-header" onclick="toggleExercise(this)">
+        <div class="exercise-left">
+            <div class="exercise-number">45</div>
+            <div class="exercise-info">
+                <div class="exercise-title">Ejercicio 45</div>
+            </div>
+        </div>
+        <div class="exercise-tags">
+            <span class="tag tag-html">HTML</span>
+            <span class="tag tag-css">CSS</span>
+        </div>
+        <div class="expand-icon">▼</div>
+    </div>
+    <div class="exercise-content">
+        <div class="exercise-inner">
+            <div class="code-tabs">
+                <button class="code-tab active" onclick="switchTab(event, 'html-css-45')">HTML</button>
+                <button class="code-tab" onclick="switchTab(event, 'css-css-45')">CSS</button>
+            </div>
+            <div id="html-css-45" class="tab-content active">
+                <div class="code-images-grid one-column">
+                    <div class="code-image-wrapper">
+                        <h4>Código HTML</h4>
+                        <div class="code-image-container">
+                            <img src="./img/css/html/html45.png" alt="Código HTML">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="css-css-45" class="tab-content">
+                <div class="code-images-grid one-column">
+                    <div class="code-image-wrapper">
+                        <h4>Código CSS</h4>
+                        <div class="code-image-container">
+                            <img src="./img/css/css/css45.png" alt="Código CSS">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="action-buttons">
+                <a href="./ejercicios/css 2/Problema45/45.html" class="action-btn btn-execute" target="_blank">
+                    Ver Ejecución
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- EJERCICIO 46 - HTML + CSS -->
+<div class="exercise-item">
+    <div class="exercise-header" onclick="toggleExercise(this)">
+        <div class="exercise-left">
+            <div class="exercise-number">46</div>
+            <div class="exercise-info">
+                <div class="exercise-title">Ejercicio 46</div>
+            </div>
+        </div>
+        <div class="exercise-tags">
+            <span class="tag tag-html">HTML</span>
+            <span class="tag tag-css">CSS</span>
+        </div>
+        <div class="expand-icon">▼</div>
+    </div>
+    <div class="exercise-content">
+        <div class="exercise-inner">
+            <div class="code-tabs">
+                <button class="code-tab active" onclick="switchTab(event, 'html-css-46')">HTML</button>
+                <button class="code-tab" onclick="switchTab(event, 'css-css-46')">CSS</button>
+            </div>
+            <div id="html-css-46" class="tab-content active">
+                <div class="code-images-grid one-column">
+                    <div class="code-image-wrapper">
+                        <h4>Código HTML</h4>
+                        <div class="code-image-container">
+                            <img src="./img/css/html/html46.png" alt="Código HTML">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="css-css-46" class="tab-content">
+                <div class="code-images-grid one-column">
+                    <div class="code-image-wrapper">
+                        <h4>Código CSS</h4>
+                        <div class="code-image-container">
+                            <img src="./img/css/css/css46.png" alt="Código CSS">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="action-buttons">
+                <a href="./ejercicios/css 2/Problema46/46.html" class="action-btn btn-execute" target="_blank">
+                    Ver Ejecución
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- EJERCICIO 49 - HTML + CSS -->
+<div class="exercise-item">
+    <div class="exercise-header" onclick="toggleExercise(this)">
+        <div class="exercise-left">
+            <div class="exercise-number">49</div>
+            <div class="exercise-info">
+                <div class="exercise-title">Ejercicio 49</div>
+            </div>
+        </div>
+        <div class="exercise-tags">
+            <span class="tag tag-html">HTML</span>
+            <span class="tag tag-css">CSS</span>
+        </div>
+        <div class="expand-icon">▼</div>
+    </div>
+    <div class="exercise-content">
+        <div class="exercise-inner">
+            <div class="code-tabs">
+                <button class="code-tab active" onclick="switchTab(event, 'html-css-49')">HTML</button>
+                <button class="code-tab" onclick="switchTab(event, 'css-css-49')">CSS</button>
+            </div>
+            <div id="html-css-49" class="tab-content active">
+                <div class="code-images-grid one-column">
+                    <div class="code-image-wrapper">
+                        <h4>Código HTML</h4>
+                        <div class="code-image-container">
+                            <img src="./img/css/html/html49.png" alt="Código HTML">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="css-css-49" class="tab-content">
+                <div class="code-images-grid one-column">
+                    <div class="code-image-wrapper">
+                        <h4>Código CSS</h4>
+                        <div class="code-image-container">
+                            <img src="./img/css/css/css49.png" alt="Código CSS">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="action-buttons">
+                <a href="./ejercicios/css 2/Problema49/49.html" class="action-btn btn-execute" target="_blank">
+                    Ver Ejecución
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- EJERCICIO 50 - HTML + CSS -->
+<div class="exercise-item">
+    <div class="exercise-header" onclick="toggleExercise(this)">
+        <div class="exercise-left">
+            <div class="exercise-number">50</div>
+            <div class="exercise-info">
+                <div class="exercise-title">Ejercicio 50</div>
+            </div>
+        </div>
+        <div class="exercise-tags">
+            <span class="tag tag-html">HTML</span>
+            <span class="tag tag-css">CSS</span>
+        </div>
+        <div class="expand-icon">▼</div>
+    </div>
+    <div class="exercise-content">
+        <div class="exercise-inner">
+            <div class="code-tabs">
+                <button class="code-tab active" onclick="switchTab(event, 'html-css-50')">HTML</button>
+                <button class="code-tab" onclick="switchTab(event, 'css-css-50')">CSS</button>
+            </div>
+            <div id="html-css-50" class="tab-content active">
+                <div class="code-images-grid one-column">
+                    <div class="code-image-wrapper">
+                        <h4>Código HTML</h4>
+                        <div class="code-image-container">
+                            <img src="./img/css/html/html50.png" alt="Código HTML">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="css-css-50" class="tab-content">
+                <div class="code-images-grid one-column">
+                    <div class="code-image-wrapper">
+                        <h4>Código CSS</h4>
+                        <div class="code-image-container">
+                            <img src="./img/css/css/css50.png" alt="Código CSS">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="action-buttons">
+                <a href="./ejercicios/css 2/Problema50/50.html" class="action-btn btn-execute" target="_blank">
+                    Ver Ejecución
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- EJERCICIO 51 - HTML + CSS -->
+<div class="exercise-item">
+    <div class="exercise-header" onclick="toggleExercise(this)">
+        <div class="exercise-left">
+            <div class="exercise-number">51</div>
+            <div class="exercise-info">
+                <div class="exercise-title">Ejercicio 51</div>
+            </div>
+        </div>
+        <div class="exercise-tags">
+            <span class="tag tag-html">HTML</span>
+            <span class="tag tag-css">CSS</span>
+        </div>
+        <div class="expand-icon">▼</div>
+    </div>
+    <div class="exercise-content">
+        <div class="exercise-inner">
+            <div class="code-tabs">
+                <button class="code-tab active" onclick="switchTab(event, 'html-css-51')">HTML</button>
+                <button class="code-tab" onclick="switchTab(event, 'css-css-51')">CSS</button>
+            </div>
+            <div id="html-css-51" class="tab-content active">
+                <div class="code-images-grid one-column">
+                    <div class="code-image-wrapper">
+                        <h4>Código HTML</h4>
+                        <div class="code-image-container">
+                            <img src="./img/css/html/html51.png" alt="Código HTML">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="css-css-51" class="tab-content">
+                <div class="code-images-grid one-column">
+                    <div class="code-image-wrapper">
+                        <h4>Código CSS</h4>
+                        <div class="code-image-container">
+                            <img src="./img/css/css/css51.png" alt="Código CSS">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="action-buttons">
+                <a href="./ejercicios/css 2/Problema51/51.html" class="action-btn btn-execute" target="_blank">
+                    Ver Ejecución
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- EJERCICIO 52 - HTML + CSS -->
+<div class="exercise-item">
+    <div class="exercise-header" onclick="toggleExercise(this)">
+        <div class="exercise-left">
+            <div class="exercise-number">52</div>
+            <div class="exercise-info">
+                <div class="exercise-title">Ejercicio 52</div>
+            </div>
+        </div>
+        <div class="exercise-tags">
+            <span class="tag tag-html">HTML</span>
+            <span class="tag tag-css">CSS</span>
+        </div>
+        <div class="expand-icon">▼</div>
+    </div>
+    <div class="exercise-content">
+        <div class="exercise-inner">
+            <div class="code-tabs">
+                <button class="code-tab active" onclick="switchTab(event, 'html-css-52')">HTML</button>
+                <button class="code-tab" onclick="switchTab(event, 'css-css-52')">CSS</button>
+            </div>
+            <div id="html-css-52" class="tab-content active">
+                <div class="code-images-grid one-column">
+                    <div class="code-image-wrapper">
+                        <h4>Código HTML</h4>
+                        <div class="code-image-container">
+                            <img src="./img/css/html/html52.png" alt="Código HTML">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="css-css-52" class="tab-content">
+                <div class="code-images-grid one-column">
+                    <div class="code-image-wrapper">
+                        <h4>Código CSS</h4>
+                        <div class="code-image-container">
+                            <img src="./img/css/css/css52.png" alt="Código CSS">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="action-buttons">
+                <a href="./ejercicios/css 2/Problema52/52.html" class="action-btn btn-execute" target="_blank">
+                    Ver Ejecución
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- EJERCICIO 53 - HTML + CSS -->
+<div class="exercise-item">
+    <div class="exercise-header" onclick="toggleExercise(this)">
+        <div class="exercise-left">
+            <div class="exercise-number">53</div>
+            <div class="exercise-info">
+                <div class="exercise-title">Ejercicio 53</div>
+            </div>
+        </div>
+        <div class="exercise-tags">
+            <span class="tag tag-html">HTML</span>
+            <span class="tag tag-css">CSS</span>
+        </div>
+        <div class="expand-icon">▼</div>
+    </div>
+    <div class="exercise-content">
+        <div class="exercise-inner">
+            <div class="code-tabs">
+                <button class="code-tab active" onclick="switchTab(event, 'html-css-53')">HTML</button>
+                <button class="code-tab" onclick="switchTab(event, 'css-css-53')">CSS</button>
+            </div>
+            <div id="html-css-53" class="tab-content active">
+                <div class="code-images-grid one-column">
+                    <div class="code-image-wrapper">
+                        <h4>Código HTML</h4>
+                        <div class="code-image-container">
+                            <img src="./img/css/html/html53.png" alt="Código HTML">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="css-css-53" class="tab-content">
+                <div class="code-images-grid one-column">
+                    <div class="code-image-wrapper">
+                        <h4>Código CSS</h4>
+                        <div class="code-image-container">
+                            <img src="./img/css/css/css53.png" alt="Código CSS">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="action-buttons">
+                <a href="./ejercicios/css 2/Problema53/53.html" class="action-btn btn-execute" target="_blank">
+                    Ver Ejecución
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- EJERCICIO 54 - HTML + CSS -->
+<div class="exercise-item">
+    <div class="exercise-header" onclick="toggleExercise(this)">
+        <div class="exercise-left">
+            <div class="exercise-number">54</div>
+            <div class="exercise-info">
+                <div class="exercise-title">Ejercicio 54</div>
+            </div>
+        </div>
+        <div class="exercise-tags">
+            <span class="tag tag-html">HTML</span>
+            <span class="tag tag-css">CSS</span>
+        </div>
+        <div class="expand-icon">▼</div>
+    </div>
+    <div class="exercise-content">
+        <div class="exercise-inner">
+            <div class="code-tabs">
+                <button class="code-tab active" onclick="switchTab(event, 'html-css-54')">HTML</button>
+                <button class="code-tab" onclick="switchTab(event, 'css-css-54')">CSS</button>
+            </div>
+            <div id="html-css-54" class="tab-content active">
+                <div class="code-images-grid one-column">
+                    <div class="code-image-wrapper">
+                        <h4>Código HTML</h4>
+                        <div class="code-image-container">
+                            <img src="./img/css/html/html54.png" alt="Código HTML">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="css-css-54" class="tab-content">
+                <div class="code-images-grid one-column">
+                    <div class="code-image-wrapper">
+                        <h4>Código CSS</h4>
+                        <div class="code-image-container">
+                            <img src="./img/css/css/css54.png" alt="Código CSS">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="action-buttons">
+                <a href="./ejercicios/css 2/Problema54/54.html" class="action-btn btn-execute" target="_blank">
+                    Ver Ejecución
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- EJERCICIO 55 - HTML + CSS -->
+<div class="exercise-item">
+    <div class="exercise-header" onclick="toggleExercise(this)">
+        <div class="exercise-left">
+            <div class="exercise-number">55</div>
+            <div class="exercise-info">
+                <div class="exercise-title">Ejercicio 55</div>
+            </div>
+        </div>
+        <div class="exercise-tags">
+            <span class="tag tag-html">HTML</span>
+            <span class="tag tag-css">CSS</span>
+        </div>
+        <div class="expand-icon">▼</div>
+    </div>
+    <div class="exercise-content">
+        <div class="exercise-inner">
+            <div class="code-tabs">
+                <button class="code-tab active" onclick="switchTab(event, 'html-css-55')">HTML</button>
+                <button class="code-tab" onclick="switchTab(event, 'css-css-55')">CSS</button>
+            </div>
+            <div id="html-css-55" class="tab-content active">
+                <div class="code-images-grid one-column">
+                    <div class="code-image-wrapper">
+                        <h4>Código HTML</h4>
+                        <div class="code-image-container">
+                            <img src="./img/css/html/html55.png" alt="Código HTML">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="css-css-55" class="tab-content">
+                <div class="code-images-grid one-column">
+                    <div class="code-image-wrapper">
+                        <h4>Código CSS</h4>
+                        <div class="code-image-container">
+                            <img src="./img/css/css/css55.png" alt="Código CSS">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="action-buttons">
+                <a href="./ejercicios/css 2/Problema55/55.html" class="action-btn btn-execute" target="_blank">
+                    Ver Ejecución
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- EJERCICIO 56 - HTML + CSS -->
+<div class="exercise-item">
+    <div class="exercise-header" onclick="toggleExercise(this)">
+        <div class="exercise-left">
+            <div class="exercise-number">56</div>
+            <div class="exercise-info">
+                <div class="exercise-title">Ejercicio 56</div>
+            </div>
+        </div>
+        <div class="exercise-tags">
+            <span class="tag tag-html">HTML</span>
+            <span class="tag tag-css">CSS</span>
+        </div>
+        <div class="expand-icon">▼</div>
+    </div>
+    <div class="exercise-content">
+        <div class="exercise-inner">
+            <div class="code-tabs">
+                <button class="code-tab active" onclick="switchTab(event, 'html-css-56')">HTML</button>
+                <button class="code-tab" onclick="switchTab(event, 'css-css-56')">CSS</button>
+            </div>
+            <div id="html-css-56" class="tab-content active">
+                <div class="code-images-grid one-column">
+                    <div class="code-image-wrapper">
+                        <h4>Código HTML</h4>
+                        <div class="code-image-container">
+                            <img src="./img/css/html/html56.png" alt="Código HTML">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="css-css-56" class="tab-content">
+                <div class="code-images-grid one-column">
+                    <div class="code-image-wrapper">
+                        <h4>Código CSS</h4>
+                        <div class="code-image-container">
+                            <img src="./img/css/css/css56.png" alt="Código CSS">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="action-buttons">
+                <a href="./ejercicios/css 2/Problema56/56.html" class="action-btn btn-execute" target="_blank">
+                    Ver Ejecución
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- EJERCICIO 57 - HTML + CSS -->
+<div class="exercise-item">
+    <div class="exercise-header" onclick="toggleExercise(this)">
+        <div class="exercise-left">
+            <div class="exercise-number">57</div>
+            <div class="exercise-info">
+                <div class="exercise-title">Ejercicio 57</div>
+            </div>
+        </div>
+        <div class="exercise-tags">
+            <span class="tag tag-html">HTML</span>
+            <span class="tag tag-css">CSS</span>
+        </div>
+        <div class="expand-icon">▼</div>
+    </div>
+    <div class="exercise-content">
+        <div class="exercise-inner">
+            <div class="code-tabs">
+                <button class="code-tab active" onclick="switchTab(event, 'html-css-57')">HTML</button>
+                <button class="code-tab" onclick="switchTab(event, 'css-css-57')">CSS</button>
+            </div>
+            <div id="html-css-57" class="tab-content active">
+                <div class="code-images-grid one-column">
+                    <div class="code-image-wrapper">
+                        <h4>Código HTML</h4>
+                        <div class="code-image-container">
+                            <img src="./img/css/html/html57.png" alt="Código HTML">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="css-css-57" class="tab-content">
+                <div class="code-images-grid one-column">
+                    <div class="code-image-wrapper">
+                        <h4>Código CSS</h4>
+                        <div class="code-image-container">
+                            <img src="./img/css/css/css57.png" alt="Código CSS">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="action-buttons">
+                <a href="./ejercicios/css 2/Problema57/57.html" class="action-btn btn-execute" target="_blank">
+                    Ver Ejecución
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- EJERCICIO 58 - HTML + CSS -->
+<div class="exercise-item">
+    <div class="exercise-header" onclick="toggleExercise(this)">
+        <div class="exercise-left">
+            <div class="exercise-number">58</div>
+            <div class="exercise-info">
+                <div class="exercise-title">Ejercicio 58</div>
+            </div>
+        </div>
+        <div class="exercise-tags">
+            <span class="tag tag-html">HTML</span>
+            <span class="tag tag-css">CSS</span>
+        </div>
+        <div class="expand-icon">▼</div>
+    </div>
+    <div class="exercise-content">
+        <div class="exercise-inner">
+            <div class="code-tabs">
+                <button class="code-tab active" onclick="switchTab(event, 'html-css-58')">HTML</button>
+                <button class="code-tab" onclick="switchTab(event, 'css-css-58')">CSS</button>
+            </div>
+            <div id="html-css-58" class="tab-content active">
+                <div class="code-images-grid one-column">
+                    <div class="code-image-wrapper">
+                        <h4>Código HTML</h4>
+                        <div class="code-image-container">
+                            <img src="./img/css/html/html58.png" alt="Código HTML">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="css-css-58" class="tab-content">
+                <div class="code-images-grid one-column">
+                    <div class="code-image-wrapper">
+                        <h4>Código CSS</h4>
+                        <div class="code-image-container">
+                            <img src="./img/css/css/css58.png" alt="Código CSS">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="action-buttons">
+                <a href="./ejercicios/css 2/Problema58/58.html" class="action-btn btn-execute" target="_blank">
+                    Ver Ejecución
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- EJERCICIO 59 - HTML + CSS -->
+<div class="exercise-item">
+    <div class="exercise-header" onclick="toggleExercise(this)">
+        <div class="exercise-left">
+            <div class="exercise-number">59</div>
+            <div class="exercise-info">
+                <div class="exercise-title">Ejercicio 59</div>
+            </div>
+        </div>
+        <div class="exercise-tags">
+            <span class="tag tag-html">HTML</span>
+            <span class="tag tag-css">CSS</span>
+        </div>
+        <div class="expand-icon">▼</div>
+    </div>
+    <div class="exercise-content">
+        <div class="exercise-inner">
+            <div class="code-tabs">
+                <button class="code-tab active" onclick="switchTab(event, 'html-css-59')">HTML</button>
+                <button class="code-tab" onclick="switchTab(event, 'css-css-59')">CSS</button>
+            </div>
+            <div id="html-css-59" class="tab-content active">
+                <div class="code-images-grid one-column">
+                    <div class="code-image-wrapper">
+                        <h4>Código HTML</h4>
+                        <div class="code-image-container">
+                            <img src="./img/css/html/html59.png" alt="Código HTML">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="css-css-59" class="tab-content">
+                <div class="code-images-grid one-column">
+                    <div class="code-image-wrapper">
+                        <h4>Código CSS</h4>
+                        <div class="code-image-container">
+                            <img src="./img/css/css/css59.png" alt="Código CSS">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="action-buttons">
+                <a href="./ejercicios/css 2/Problema59/59.html" class="action-btn btn-execute" target="_blank">
+                    Ver Ejecución
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+            </div>
+
+        </div>
+
+
+        <!-- Sección: Revista Digital -->
+        <div id="revista" class="content-page" style="background: #f8f9fa;">
+            <h2>📖 Revista Digital CSS</h2>
+            <p style="color: #666; margin-bottom: 30px;">
+                Explora nuestra revista digital interactiva sobre CSS y diseño web moderno.
+            </p>
+
+            <div class="topic-box" style="background: white;">
+                <h3>Revista: El Mundo del CSS</h3>
+                <p style="margin-bottom: 20px;">
+                    Una revista digital que explora las técnicas más modernas de CSS, incluyendo Grid,
+                    Flexbox, animaciones, variables CSS y mucho más.
+                </p>
+
+                <!-- Contenedor del iframe -->
+                <div
+                    style="position: relative; width: 100%; padding-bottom: 75%; background: #e0e0e0; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+                    <iframe
+                        src="https://online.fliphtml5.com/qkigw/orhx/?classId=49dded09-8986-4d72-86f5-6e8cf2db608f&assignmentId=b1a17ff1-90b2-488d-9de5-ac190ea9755f&submissionId=faf33ca7-ea2b-e5da-5c86-2d4333ae73f8#p=1"
+                        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none;"
+                        title="Revista Digital CSS" allowfullscreen>
+                    </iframe>
+                </div>
+
+                <p style="margin-top: 20px; text-align: center;">
+                    <a href="./revista/index.html" target="_blank" class="action-btn btn-primary"
+                        style="display: inline-flex; text-decoration: none;">
+                        🔗 Abrir revista en pantalla completa
+                    </a>
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-info">
+                <h3>Luis Fernando Hernández Medina</h3>
+                <p><strong>Email:</strong> <a href="mailto:hdzl8194@gmail.com">hdzl8194@gmail.com</a></p>
+                <p><strong>Materia:</strong> Aplicaciones Web</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 Proyecto Final - Aplicaciones Web. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>

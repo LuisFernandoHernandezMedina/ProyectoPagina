@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 19</title>
+    <style>
+        .con-scroll {
+            min-height: 1500px;
+            background-image: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background-repeat: no-repeat;
+            background-attachment: scroll;
+            padding: 20px;
+            color: white;
+        }
+        
+        .con-fixed {
+            min-height: 1500px;
+            background-image: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            padding: 20px;
+            color: white;
+        }
+        
+        .contenido {
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            color: #2c3e50;
+        }
+    </style>
+</head>
+<body>
+    <div class="con-scroll">
+        <div class="contenido">
+            <h2>Ejemplo 1: background-attachment: scroll</h2>
+            <p>Con <strong>scroll</strong>, el fondo se mueve cuando haces scroll en la página.</p>
+            <p>El fondo es parte del elemento y se desplaza con él.</p>
+            <p><strong>Haz scroll hacia abajo para ver el efecto...</strong></p>
+        </div>
+        
+        <div class="contenido">
+            <h3>Más contenido...</h3>
+            <p>Sigue haciendo scroll...</p>
+            <p>Nota cómo el fondo púrpura se mueve contigo</p>
+        </div>
+        
+        <div class="contenido">
+            <h3>Aún más contenido...</h3>
+            <p>El fondo sigue moviéndose...</p>
+        </div>
+    </div>
+    
+    <div class="con-fixed">
+        <div class="contenido">
+            <h2>Ejemplo 2: background-attachment: fixed</h2>
+            <p>Con <strong>fixed</strong>, el fondo permanece FIJO en la ventana del navegador.</p>
+            <p>No importa cuánto hagas scroll, el fondo no se mueve (efecto parallax).</p>
+            <p><strong>Haz scroll para ver cómo el fondo rosa se queda quieto...</strong></p>
+        </div>
+        
+        <div class="contenido">
+            <h3>Más contenido...</h3>
+            <p>El fondo rosa NO se mueve</p>
+            <p>Solo el contenido se desplaza sobre el fondo fijo</p>
+        </div>
+        
+        <div class="contenido">
+            <h3>Contenido final...</h3>
+            <p>¿Notaste la diferencia?</p>
+            <p>El fondo rosa se mantiene en la misma posición</p>
+        </div>
+    </div>
+</body>
+</html>

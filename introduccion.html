@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introducción al Desarrollo Web - Aplicaciones Web</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <button class="menu-toggle" onclick="toggleSidebar()">☰</button>
+
+    <!-- Sidebar de navegación -->
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-logo">
+            <div class="sidebar-logo-icon">📄</div>
+            <div class="sidebar-title">Proyecto Final del Curso</div>
+        </div>
+
+        <a href="index.html" class="nav-item">Inicio</a>
+
+        <div class="nav-item has-submenu" onclick="toggleSubmenu(this)">
+            I. Introducción al desarrollo web
+        </div>
+        <div class="submenu open">
+            <a href="introduccion.html" class="submenu-item">Introducción</a>
+        </div>
+
+        <div class="nav-item has-submenu open" onclick="toggleSubmenu(this)">
+            II. Desarrollo del Front end
+        </div>
+        <div class="submenu">
+            <a href="html.html" class="submenu-item">HTML</a>
+            <a href="css.html" class="submenu-item">CSS</a>
+
+        </div>
+
+        <div class="nav-item has-submenu" onclick="toggleSubmenu(this)">
+            III. Desarrollo del Back end
+        </div>
+        <div class="submenu">
+            <a href="javascript.html" class="submenu-item">JavaScript</a>
+            <a href="exposiciones1.html" class="submenu-item">Exposiciones Unidad 3</a>
+        </div>
+
+
+        <div class="nav-item has-submenu" onclick="toggleSubmenu(this)">
+            IV. Publicación de aplicaciones web
+        </div>
+        <div class="submenu">
+            <a href="exposiciones2.html" class="submenu-item">Exposiciones Unidad 4</a>
+        </div>
+
+        <div class="nav-item has-submenu" onclick="toggleSubmenu(this)">
+            V. Proyecto final
+        </div>
+        <div class="submenu">
+            <a href="proyecto-kanban.html" class="submenu-item active">Proyecto Kanban</a>
+            </div>
+
+        <a href="conclusiones.html" class="nav-item">Conclusiones</a>
+
+            
+        </div>
+
+    <!-- Contenido principal -->
+    <div class="main-content">
+        <div class="content-page">
+            <h2>Introducción al desarrollo web</h2>
+
+            <h3>Conceptos generales del desarrollo web</h3>
+            <p>
+                El desarrollo de aplicaciones web abarca distintos elementos esenciales que permiten 
+                la creación, funcionamiento y acceso a los servicios en línea. Entre ellos se encuentran 
+                Internet y la Web, que conforman el entorno donde operan estas aplicaciones; la estructura 
+                interna y externa de una aplicación, dividida en frontend y backend; y aspectos técnicos 
+                como el hosting, los protocolos de comunicación (HTTP y HTTPS) y el modelo cliente-servidor, 
+                que describe cómo se establece el intercambio de información entre el usuario y el sistema. 
+                Comprender estos conceptos es el primer paso para entender cómo se construyen y mantienen 
+                las plataformas digitales que usamos día a día.
+            </p>
+
+            <!-- Sección de documentos -->
+            <div id="documentos" class="topic-box">
+                <h3>Actividades realizadas para esta parte:</h3>
+                <div class="documents-grid">
+
+                    <!-- Documento 1 -->
+                    <div class="document-card">
+                        <div class="document-icon">📋</div>
+                        <h3>Documento: Conceptos Básicos</h3>
+                        <div class="document-meta">
+                            <span>📅 Sep 2025</span>
+                            <span>📄 7 páginas</span>
+                        </div>
+                        <p class="document-description">
+                            Introducción a los conceptos fundamentales del desarrollo web.
+                        </p>
+                        <span class="badge badge-pdf">PDF</span>
+                        <div class="document-actions">
+                            <a href="./docs/I/CONCEPTOS WEB - HERNANDEZMEDINA.pdf" 
+                               class="btn-document btn-primary" 
+                               target="_blank">
+                                👁️ Abrir
+                            </a>
+                            <a href="./docs/I/CONCEPTOS WEB - HERNANDEZMEDINA.pdf" 
+                               class="btn-document btn-secondary" 
+                               download>
+                                💾 Descargar
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Documento 2 -->
+                    <div class="document-card">
+                        <div class="document-icon">📋</div>
+                        <h3>Documento: Entornos de desarrollo web</h3>
+                        <div class="document-meta">
+                            <span>📅 Sep 2025</span>
+                            <span>📄 4 páginas</span>
+                        </div>
+                        <p class="document-description">
+                            Breve documento que trata acerca de las ventajas y desventajas dentro del desarrollo web.
+                        </p>
+                        <span class="badge badge-pdf">PDF</span>
+                        <div class="document-actions">
+                            <a href="docs/I/Herramientas Cliente-Servidor - HERNANDEZMEDINA.pdf" 
+                               class="btn-document btn-primary" 
+                               target="_blank">
+                                👁️ Abrir
+                            </a>
+                            <a href="docs/I/Herramientas Cliente-Servidor - HERNANDEZMEDINA.pdf" 
+                               class="btn-document btn-secondary" 
+                               download>
+                                💾 Descargar
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Documento 3 -->
+                    <div class="document-card">
+                        <div class="document-icon">📋</div>
+                        <h3>Documento: Configuración de un entorno de desarrollo web</h3>
+                        <div class="document-meta">
+                            <span>📅 Sep 2025</span>
+                            <span>📄 4 páginas</span>
+                        </div>
+                        <p class="document-description">
+                            Breve documento que explica el como se instala y configura un IDE.
+                        </p>
+                        <span class="badge badge-pdf">PDF</span>
+                        <div class="document-actions">
+                            <a href="docs/I/WDE - HERNANDEZMEDINA.pdf" 
+                               class="btn-document btn-primary" 
+                               target="_blank">
+                                👁️ Abrir
+                            </a>
+                            <a href="docs/I/WDE - HERNANDEZMEDINA.pdf" 
+                               class="btn-document btn-secondary" 
+                               download>
+                                💾 Descargar
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-info">
+                <h3>Luis Fernando Hernández Medina</h3>
+                <p><strong>Email:</strong> <a href="mailto:hdzl8194@gmail.com">hdzl8194@gmail.com</a></p>
+                <p><strong>Materia:</strong> Aplicaciones Web</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 Proyecto Final - Aplicaciones Web. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulario 3</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+    }
+    h2 {
+      color: #333;
+    }
+    fieldset {
+      border: 1px solid #ccc;
+      padding: 15px;
+      margin-bottom: 30px;
+      background-color: #fff;
+    }
+    .horizontal-group {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      margin-bottom: 15px;
+    }
+    .horizontal-label {
+      min-width: 150px;
+    }
+    label {
+      margin: 10px 0 5px;
+    }
+    select, input[type="text"], input[type="radio"], input[type="checkbox"] {
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <form>
+    <fieldset>
+      <legend><strong>Laboral</strong></legend>
+
+      <div class="horizontal-group">
+        <label><input type="checkbox" name="laboral" value="cuenta_ajena"> Por cuenta ajena</label>
+        <label><input type="checkbox" name="laboral" value="autonomo"> Autónomo</label>
+      </div>
+
+      <p>¿Alguna vez en el extranjero?</p>
+      <label><input type="radio" name="extranjero" value="si"> Sí</label>
+      <select name="region">
+        <option value="ue">Dentro de la UE</option>
+        <option value="fuera_ue">Fuera de la UE</option>
+      </select>
+      <label><input type="radio" name="extranjero" value="no"> No</label>
+    </fieldset>
+
+    <fieldset>
+      <legend><strong>Personal</strong></legend>
+
+      <div class="horizontal-group">
+        <label for="nombre" class="horizontal-label">Apellidos y nombre:</label>
+        <input type="text" id="nombre" name="nombre">
+      </div>
+
+      <label for="conocimientos">Conocimientos sobre:</label>
+      <p></p>
+      <select id="conocimientos" name="conocimientos" multiple size="4">
+        <option value="informatica">Informática</option>
+        <option value="conduccion">Conducción</option>
+        <option value="finanzas">Finanzas</option>
+        <option value="leyes">Leyes</option>
+      </select>
+    </fieldset>
+
+    <button type="submit">Enviar</button>
+  </form>
+
+</body>
+</html>

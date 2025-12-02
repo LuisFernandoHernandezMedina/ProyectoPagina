@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de registro - Mi web.</title>
+</head>
+<body>
+    <h1>Formulario de registro</h1>
+    
+    <form action="" method="get">
+        <div>
+            <label for="nombre">Nombre(s)</label>
+            <input id="nombre"type="text" maxlength="50">
+            <p></p>
+        </div>
+        <div>
+            <label for="correo">Correo: </label>
+            <input type="email" id="correo">
+            <p></p>
+        </div>
+
+        <div>
+            <label for="url">URL</label>
+            <input type="url" id="url" name="url" placeholder="Ingrese una URL">
+            <p></p>
+        </div>
+
+        <div>
+            <label for="fecha">Fecha:</label>
+            <input type="date" name="fecha" id="fecha">
+            <p></p>
+        </div>
+
+        <div>
+            <label for="tiempo">Tiempo</label>
+            <input type="time" name="tiempo" id="tiempo">
+            <p></p>
+        </div>
+
+        <div>
+            <label for="fechadora">Fecha y hora:</label>
+            <input type="datetime-local" name="fechadora" id="fechadora">
+            <p></p>
+        </div>
+
+        <div>
+            <label for="mes">Mes:</label>
+            <input type="month" name="mes" id="mes">
+            <p></p>
+        </div>
+
+        <div>
+            <label for="semana">Semana:</label>
+            <input type="week" id="semana" name="semana">
+            <p></p>
+        </div>
+
+        <div>
+            <label for="numero">Número:</label>
+            <input type="number" id="numero" name="numero" min="-10" max="10" value="0">
+            <p></p>
+        </div>
+
+        <div>
+            <label for="telefono">Teléfono:</label>
+            <input type="tel" id="telefono" name="telefono">
+            <p></p>
+        </div>
+
+        <div>
+            <label for="busqueda">Término de búsqueda:</label>
+            <input type="search" id="busqueda" name="busqueda">
+            <p></p>
+        </div>
+
+        <div>
+            <label for="color">Color favorito:</label>
+            <input type="color" id="color" name="color">
+            <p></p>
+        </div>
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>

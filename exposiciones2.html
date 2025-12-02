@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exposiciones - Aplicaciones Web</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <button class="menu-toggle" onclick="toggleSidebar()">☰</button>
+
+    <!-- Sidebar de navegación -->
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-logo">
+            <div class="sidebar-logo-icon">📄</div>
+            <div class="sidebar-title">Proyecto Final del Curso</div>
+        </div>
+
+        <a href="index.html" class="nav-item">Inicio</a>
+
+        <div class="nav-item has-submenu" onclick="toggleSubmenu(this)">
+            I. Introducción al desarrollo web
+        </div>
+        <div class="submenu">
+            <a href="introduccion.html" class="submenu-item">Unidad I</a>
+        </div>
+
+        <div class="nav-item has-submenu open" onclick="toggleSubmenu(this)">
+            II. Desarrollo del Front end
+        </div>
+        <div class="submenu">
+            <a href="html.html" class="submenu-item">HTML</a>
+            <a href="css.html" class="submenu-item">CSS</a>
+
+        </div>
+
+        <div class="nav-item has-submenu" onclick="toggleSubmenu(this)">
+            III. Desarrollo del Back end
+        </div>
+        <div class="submenu">
+            <a href="javascript.html" class="submenu-item">JavaScript</a>
+            <a href="exposiciones1.html" class="submenu-item">Exposiciones Unidad 3</a>
+        </div>
+
+
+        <div class="nav-item has-submenu" onclick="toggleSubmenu(this)">
+            IV. Publicación de aplicaciones web
+        </div>
+        <div class="submenu open">
+            <a href="exposiciones2.html" class="submenu-item">Exposiciones Unidad 4</a>
+        </div>
+
+        <div class="nav-item has-submenu" onclick="toggleSubmenu(this)">
+            V. Proyecto final
+        </div>
+        <div class="submenu">
+            <a href="proyecto-kanban.html" class="submenu-item active">Proyecto Kanban</a>
+        </div>
+
+        <a href="conclusiones.html" class="nav-item">Conclusiones</a>
+
+
+    </div>
+
+    <!-- Contenido principal -->
+    <div class="main-content">
+        <div class="content-page">
+            <h2>Exposiciones de la Materia - Unidad 4</h2>
+            <p style="color: #666; font-size: 17px; margin-bottom: 40px; line-height: 1.7;">
+                En esta sección encontrarás las presentaciones de los temas expuestos durante el curso.
+                Cada exposición incluye el contenido completo y es interactiva.
+            </p>
+
+
+            <!-- EXPOSICIÓN Manejo de Sesiones -->
+            <div class="topic-box" style="background: white; margin-bottom: 50px;">
+                <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 20px;">
+                    <div
+                        style="width: 50px; height: 50px; background: linear-gradient(135deg, #bd0f23, #f04d4d); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 24px; color: white; flex-shrink: 0;">
+                        01
+                    </div>
+                    <div>
+                        <h3 style="margin: 0; color: #741121; font-size: 26px;">Clasificación de medios de publicación
+                            de una app web</h3>
+                    </div>
+                </div>
+
+                <p style="color: #555; line-height: 1.8; margin-bottom: 25px; text-align: justify;">
+                    La clasificación de los medios de publicación de una aplicación web permite identificar las
+                    diferentes opciones disponibles para desplegar un proyecto en línea, desde servicios de hosting
+                    compartido y plataformas en la nube hasta soluciones serverless y contenedores. Cada medio ofrece
+                    niveles distintos de control, escalabilidad y facilidad de uso, lo que ayuda a elegir la alternativa
+                    más adecuada según las necesidades del desarrollo
+                </p>
+
+                <!-- Iframe de la exposición -->
+                <div class="iframe-container" style="padding-bottom: 56.25%;">
+                    <iframe src="./docs/Presentaciones/Publicación de aplicaciones web.pdf"
+                        title="Exposición: Manejo de sesiones"
+                        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none;">
+                    </iframe>
+                </div>
+
+                <!-- Botón para abrir en pantalla completa -->
+                <div style="margin-top: 20px; text-align: center;">
+                    <a href="./docs/Presentaciones/Publicación de aplicaciones web.pdf" target="_blank"
+                        style="display: inline-flex; padding: 12px 28px; background: linear-gradient(135deg, #bd0f23, #f04d4d 100%); color: white; text-decoration: none; border-radius: 8px; font-weight: 600; transition: all 0.3s ease; align-items: center; gap: 10px;">
+                        🔗 Abrir presentación completa
+                    </a>
+                </div>
+            </div>
+
+            <!-- EXPOSICIÓN Herramientas web -->
+            <div class="topic-box" style="background: white; margin-bottom: 50px;">
+                <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 20px;">
+                    <div
+                        style="width: 50px; height: 50px; background: linear-gradient(135deg, #4a90e2, #357abd); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 24px; color: white; flex-shrink: 0;">
+                        02
+                    </div>
+                    <div>
+                        <h3 style="margin: 0; color: #1e4d6b; font-size: 26px;">Clasificación de los medios de
+                            publicación de una app web</h3>
+                    </div>
+                </div>
+
+                <p style="color: #555; line-height: 1.8; margin-bottom: 25px; text-align: justify;">
+                    La clasificación de los medios de publicación de una aplicación web permite identificar las
+                    diferentes opciones para desplegar un proyecto en internet, desde servicios de hosting compartido y
+                    plataformas en la nube hasta soluciones serverless. Cada alternativa ofrece niveles distintos de
+                    control, escalabilidad y facilidad de uso, ayudando a elegir el entorno más adecuado según las
+                    necesidades del desarrollo.
+                </p>
+
+                <!-- Iframe de la exposición -->
+                <div class="iframe-container" style="padding-bottom: 56.25%;">
+                    <iframe src="./docs/Presentaciones/Herramientas para publicacion de las aplicaciones web.pdf"
+                        title="Exposición: Herramientas web"
+                        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none;">
+                    </iframe>
+
+                </div>
+
+                <!-- Botón para abrir en pantalla completa -->
+                <div style="margin-top: 20px; text-align: center;">
+                    <a href="./docs/Presentaciones/Herramientas para publicacion de las aplicaciones web.pdf"
+                        target="_blank"
+                        style="display: inline-flex; padding: 12px 28px; background: linear-gradient(135deg, #4a90e2 0%, #357abd 100%); color: white; text-decoration: none; border-radius: 8px; font-weight: 600; transition: all 0.3s ease; align-items: center; gap: 10px;">
+                        🔗 Abrir presentación completa
+                    </a>
+                </div>
+            </div>
+
+            <!-- EXPOSICIÓN Funciones de bases de datos -->
+            <div class="topic-box" style="background: white; margin-bottom: 50px;">
+                <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 20px;">
+                    <div
+                        style="width: 50px; height: 50px; background: linear-gradient(135deg, #670789, #720884); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 24px; color: white; flex-shrink: 0;">
+                        03
+                    </div>
+                    <div>
+                        <h3 style="margin: 0; color: #720884; font-size: 26px;">Publicación local y remota</h3>
+                    </div>
+                </div>
+
+                <p style="color: #555; line-height: 1.8; margin-bottom: 25px; text-align: justify;">
+                    La publicación local y remota son dos formas principales de desplegar una aplicación web. La
+                    publicación local permite ejecutar y probar el proyecto directamente en tu propio equipo, ideal para
+                    desarrollo y ajustes rápidos. En cambio, la publicación remota se realiza en servidores o servicios
+                    en la nube, permitiendo que la aplicación sea accesible desde cualquier lugar y ofreciendo mayor
+                    estabilidad, disponibilidad y escalabilidad.
+                </p>
+
+                <!-- Iframe de la exposición -->
+                <div class="iframe-container" style="padding-bottom: 56.25%;">
+                    <iframe src="./docs/Presentaciones/local y remota.pdf" title="Exposición: Manejo de sesiones"
+                        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none;">
+                    </iframe>
+                </div>
+
+                <!-- Botón para abrir en pantalla completa -->
+                <div style="margin-top: 20px; text-align: center;">
+                    <a href="./docs/Presentaciones/local y remota.pdf" target="_blank"
+                        style="display: inline-flex; padding: 12px 28px; background: linear-gradient(135deg, #670789, #720884 100%); color: white; text-decoration: none; border-radius: 8px; font-weight: 600; transition: all 0.3s ease; align-items: center; gap: 10px;">
+                        🔗 Abrir presentación completa
+                    </a>
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-info">
+                <h3>Luis Fernando Hernández Medina</h3>
+                <p><strong>Email:</strong> <a href="mailto:hdzl8194@gmail.com">hdzl8194@gmail.com</a></p>
+                <p><strong>Materia:</strong> Aplicaciones Web</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 Proyecto Final - Aplicaciones Web. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>

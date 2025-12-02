@@ -1,0 +1,2656 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desarrollo JavaScript - Aplicaciones Web</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <button class="menu-toggle" onclick="toggleSidebar()">☰</button>
+
+    <!-- Sidebar de navegación -->
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-logo">
+            <div class="sidebar-logo-icon">📄</div>
+            <div class="sidebar-title">Proyecto Final del Curso</div>
+        </div>
+
+        <a href="index.html" class="nav-item">Inicio</a>
+
+        <div class="nav-item has-submenu" onclick="toggleSubmenu(this)">
+            I. Introducción al desarrollo web
+        </div>
+        <div class="submenu">
+            <a href="introduccion.html" class="submenu-item">Unidad I</a>
+        </div>
+
+        <div class="nav-item has-submenu open" onclick="toggleSubmenu(this)">
+            II. Desarrollo del Front end
+        </div>
+        <div class="submenu">
+            <a href="html.html" class="submenu-item">HTML</a>
+            <div class="submenu-level-2">
+                <a href="#desarrollo" class="submenu-item-2">Desarrollo HTML</a>
+                <a href="#ejercicios" class="submenu-item-2">Ejercicios Prácticos</a>
+                <a href="#tabla-periodica" class="submenu-item-2">Tabla Periódica HTML</a>
+            </div>
+            <a href="css.html" class="submenu-item">CSS</a>
+
+        </div>
+
+        <div class="nav-item has-submenu" onclick="toggleSubmenu(this)">
+            III. Desarrollo del Back end
+        </div>
+        <div class="submenu open">
+            <a href="javascript.html" class="submenu-item">JavaScript</a>
+            <div class="submenu-level-2">
+                <a href="#desarrollo-js" class="submenu-item-2">Desarrollo JavaScript</a>
+                <a href="#ejercicios-js" class="submenu-item-2">Ejercicios JavaScript</a>
+                <a href="#revista-js" class="submenu-item-2">Revista Digital</a>
+            </div>
+            <a href="exposiciones1.html" class="submenu-item">Exposiciones Unidad 3</a>
+        </div>
+
+
+        <div class="nav-item has-submenu" onclick="toggleSubmenu(this)">
+            IV. Publicación de aplicaciones web
+        </div>
+        <div class="submenu">
+            <a href="exposiciones2.html" class="submenu-item">Exposiciones Unidad 4</a>
+        </div>
+
+        <div class="nav-item has-submenu" onclick="toggleSubmenu(this)">
+            V. Proyecto final
+        </div>
+        <div class="submenu">
+            <a href="proyecto-kanban.html" class="submenu-item active">Proyecto Kanban</a>
+            </div>
+
+        <a href="conclusiones.html" class="nav-item">Conclusiones</a>
+
+            
+        </div>
+
+    <!-- Contenido principal -->
+    <div class="main-content">
+        <!-- Sección: Desarrollo JavaScript -->
+        <div id="desarrollo-js" class="content-page">
+            <h2>Desarrollo con JavaScript</h2>
+
+            <h3>¿Qué es JavaScript?</h3>
+            <p>
+                <strong>JavaScript</strong> es el lenguaje de programación que añade interactividad y
+                comportamiento dinámico a las páginas web. Mientras que HTML define la estructura y CSS
+                el estilo, JavaScript se encarga de la funcionalidad: responder a eventos del usuario,
+                manipular el contenido de la página, validar formularios, realizar peticiones al servidor
+                y mucho más.
+            </p>
+            <p>
+                Creado en 1995 por Brendan Eich, JavaScript ha evolucionado hasta convertirse en uno de
+                los lenguajes de programación más populares del mundo. Con la llegada de Node.js, JavaScript
+                también se utiliza en el desarrollo del lado del servidor, convirtiéndose en un lenguaje
+                versátil para el desarrollo web completo (full-stack).
+            </p>
+
+            <div class="topic-box">
+                <h3>Características principales de JavaScript</h3>
+                <ul>
+                    <li><strong>Lenguaje interpretado:</strong> Se ejecuta directamente en el navegador</li>
+                    <li><strong>Orientado a eventos:</strong> Responde a acciones del usuario (clicks, teclas, etc.)
+                    </li>
+                    <li><strong>Manipulación del DOM:</strong> Modifica la estructura y contenido de la página</li>
+                    <li><strong>Asíncrono:</strong> Puede ejecutar operaciones sin bloquear la página</li>
+                    <li><strong>Versátil:</strong> Funciona en frontend, backend, móviles y más</li>
+                </ul>
+            </div>
+
+            <div class="topic-box">
+                <h3>Ejemplo básico de JavaScript</h3>
+                <div class="code-block">
+                    <span class="comment">// Variables y tipos de datos</span>
+                    <span class="keyword">let</span> nombre = <span class="string">"Juan"</span>;
+                    <span class="keyword">const</span> edad = <span class="value">25</span>;
+                    <span class="keyword">let</span> esEstudiante = <span class="keyword">true</span>;
+
+                    <span class="comment">// Funciones</span>
+                    <span class="keyword">function</span> <span class="selector">saludar</span>(persona) {
+                    <span class="keyword">return</span> <span class="string">`Hola, ${persona}!`</span>;
+                    }
+
+                    <span class="comment">// Manipulación del DOM</span>
+                    <span class="keyword">const</span> boton = document.<span
+                        class="property">getElementById</span>(<span class="string">'miBoton'</span>);
+                    boton.<span class="property">addEventListener</span>(<span class="string">'click'</span>, <span
+                        class="keyword">function</span>() {
+                    alert(<span class="selector">saludar</span>(nombre));
+                    });
+
+                    <span class="comment">// Arrays y métodos</span>
+                    <span class="keyword">const</span> numeros = [<span class="value">1, 2, 3, 4, 5</span>];
+                    <span class="keyword">const</span> dobles = numeros.<span class="property">map</span>(n => n * <span
+                        class="value">2</span>);
+                    console.<span class="property">log</span>(dobles); <span class="comment">// [2, 4, 6, 8, 10]</span>
+                </div>
+            </div>
+
+            <h3>Formas de incluir JavaScript</h3>
+
+            <div class="topic-box">
+                <h3>1. JavaScript Inline (en línea)</h3>
+                <p>Se escribe directamente en atributos de eventos HTML.</p>
+                <div class="code-block">
+                    <span class="tag">&lt;button</span> <span class="attribute">onclick</span>=<span
+                        class="string">"alert('Hola')"</span><span class="tag">&gt;</span>Click aquí<span
+                        class="tag">&lt;/button&gt;</span>
+                </div>
+            </div>
+
+            <div class="topic-box">
+                <h3>2. JavaScript Interno (en el documento)</h3>
+                <p>Se define dentro de etiquetas <code>&lt;script&gt;</code> en el HTML.</p>
+                <div class="code-block">
+                    <span class="tag">&lt;script&gt;</span>
+                    <span class="keyword">function</span> <span class="selector">mostrarMensaje</span>() {
+                    alert(<span class="string">'Hola desde JavaScript interno'</span>);
+                    }
+                    <span class="tag">&lt;/script&gt;</span>
+                </div>
+            </div>
+
+            <div class="topic-box">
+                <h3>3. JavaScript Externo (archivo separado)</h3>
+                <p>Se vincula un archivo .js externo usando la etiqueta <code>&lt;script&gt;</code>.</p>
+                <div class="code-block">
+                    <span class="tag">&lt;script</span> <span class="attribute">src</span>=<span
+                        class="string">"script.js"</span><span class="tag">&gt;&lt;/script&gt;</span>
+                </div>
+            </div>
+
+            <h3>Conceptos fundamentales de JavaScript</h3>
+
+            <div class="topic-box">
+                <h3>Variables y Constantes</h3>
+                <div class="code-block">
+                    <span class="comment">// let: variable que puede cambiar</span>
+                    <span class="keyword">let</span> contador = <span class="value">0</span>;
+                    contador = <span class="value">1</span>; <span class="comment">// ✓ Permitido</span>
+
+                    <span class="comment">// const: constante que no puede cambiar</span>
+                    <span class="keyword">const</span> PI = <span class="value">3.14159</span>;
+                    <span class="comment">// PI = 3; // ✗ Error</span>
+
+                    <span class="comment">// var: antigua forma (evitar usar)</span>
+                    <span class="keyword">var</span> nombre = <span class="string">"Ana"</span>;
+                </div>
+            </div>
+
+            <div class="topic-box">
+                <h3>Eventos del DOM</h3>
+                <div class="code-block">
+                    <span class="comment">// Evento click</span>
+                    document.<span class="property">getElementById</span>(<span class="string">'boton'</span>).<span
+                        class="property">addEventListener</span>(<span class="string">'click'</span>, <span
+                        class="keyword">function</span>() {
+                    console.<span class="property">log</span>(<span class="string">'Botón clickeado'</span>);
+                    });
+
+                    <span class="comment">// Evento de teclado</span>
+                    document.<span class="property">addEventListener</span>(<span class="string">'keydown'</span>, (e)
+                    => {
+                    console.<span class="property">log</span>(<span class="string">`Tecla presionada: ${e.key}`</span>);
+                    });
+                </div>
+            </div>
+        </div>
+
+        <!-- Sección: Ejercicios JavaScript -->
+        <div id="ejercicios-js" class="exercises-section">
+            <h2>💻 Ejercicios de JavaScript</h2>
+            <p style="color: #666; font-size: 16px; margin-bottom: 40px;">
+                Practica JavaScript con estos ejercicios que incluyen manipulación del DOM, eventos,
+                y funcionalidades interactivas.
+            </p>
+
+            <!-- Lista de Ejercicios JavaScript -->
+            <div class="exercises-list">
+
+                <!-- EJERCICIO 2 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">02</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 2</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/js/html/html2.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/js/1/problema2/index.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 3 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">03</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 3</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/js/html/html3.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/js/1/problema3/index.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 4 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">04</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 4</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/js/html/html4.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema4/4"
+                                    class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 5 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">05</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 5</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/js/html/html5.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/js/1/problema5/index.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 6 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">06</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 6</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/js/html/html6.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/js/1/problema6/index.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 7 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">07</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 7</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/js/html/html7.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/js/1/problema7/index.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 8 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">08</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 8</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/js/html/html8.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/js/1/problema8/index.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 9 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">09</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 9</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/js/html/html9.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/js/1/problema9/index.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 10 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">10</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 10</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/js/html/html10.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/js/1/problema10/index.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 11 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">11</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 11</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/js/html/html11.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/js/1/problema11/index.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 12 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">12</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 12</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/js/html/html12.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/js/1/problema12/index.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 13 --->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">13</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 13</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-js">JavaScript</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- CÓDIGO HTML BASE (común para todos) -->
+                            <div class="code-image-wrapper"
+                                style="background: linear-gradient(135deg, #e8f4f8 0%, #d4e8f0 100%); border: 2px solid #4a90e2;">
+                                <h4 style="color: #1e4d6b;"> Código HTML Base</h4>
+                                <div class="code-image-container">
+                                    <img src="./img/js/html/html13.png" alt="">
+                                </div>
+                            </div>
+
+                            <!-- TABS PARA CADA PUNTO -->
+                            <div style="margin-top: 30px;">
+                                <h3 style="color: #1e4d6b; margin-bottom: 20px; font-size: 22px;"> Puntos del ejercicio:
+                                </h3>
+
+                                <!-- Tabs de navegación entre puntos -->
+                                <div class="code-tabs" style="flex-wrap: wrap;">
+                                    <button class="code-tab active"
+                                        onclick="switchTab(event, 'punto-13-1')">13.1</button>
+                                    <button class="code-tab" onclick="switchTab(event, 'punto-13-2')">13.2</button>
+                                    <button class="code-tab" onclick="switchTab(event, 'punto-13-3')">13.3</button>
+                                    <button class="code-tab" onclick="switchTab(event, 'punto-13-4')">13.4</button>
+                                    <button class="code-tab" onclick="switchTab(event, 'punto-13-5')">13.5</button>
+                                    <button class="code-tab" onclick="switchTab(event, 'punto-13-6')">13.6</button>
+                                    <button class="code-tab" onclick="switchTab(event, 'punto-13-7')">13.7</button>
+                                </div>
+
+                                <!-- CONTENIDO PUNTO 1 -->
+                                <div id="punto-13-1" class="tab-content active">
+                                    <div
+                                        style="background: #fafbfc; padding: 25px; border-radius: 10px; margin-top: 20px;">
+                                        <div class="code-image-wrapper">
+                                            <h4>JavaScript - Punto 13.1</h4>
+                                            <div class="code-image-container">
+                                                <img src="./img/js/js/js13.1.png" alt="">
+                                            </div>
+                                        </div>
+                                        <div class="action-buttons" style="margin-top: 20px;">
+                                            <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema13/13.1"
+                                                class="action-btn btn-execute" target="_blank">
+                                                ▶️ Ver Ejecución Punto 13.1
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- CONTENIDO PUNTO 2 -->
+                                <div id="punto-13-2" class="tab-content">
+                                    <div
+                                        style="background: #fafbfc; padding: 25px; border-radius: 10px; margin-top: 20px;">
+                                        <div class="code-image-wrapper">
+                                            <h4>JavaScript - Punto 13.2</h4>
+                                            <div class="code-image-container">
+                                                <img src="./img/js/js/js13.2.png" alt="">
+                                            </div>
+                                        </div>
+                                        <div class="action-buttons" style="margin-top: 20px;">
+                                            <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema13/13.2"
+                                                class="action-btn btn-execute" target="_blank">
+                                                ▶️ Ver Ejecución Punto 13.2
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- CONTENIDO PUNTO 3 -->
+                                <div id="punto-13-3" class="tab-content">
+                                    <div
+                                        style="background: #fafbfc; padding: 25px; border-radius: 10px; margin-top: 20px;">
+                                        <div class="code-image-wrapper">
+                                            <h4>JavaScript - Punto 13.3</h4>
+                                            <div class="code-image-container">
+                                                <img src="./img/js/js/js13.3.png" alt="">
+                                            </div>
+                                        </div>
+                                        <div class="action-buttons" style="margin-top: 20px;">
+                                            <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema13/13.3"
+                                                class="action-btn btn-execute" target="_blank">
+                                                ▶️ Ver Ejecución Punto 13.3
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- CONTENIDO PUNTO 4 -->
+                                <div id="punto-13-4" class="tab-content">
+                                    <div
+                                        style="background: #fafbfc; padding: 25px; border-radius: 10px; margin-top: 20px;">
+                                        <div class="code-image-wrapper">
+                                            <h4>JavaScript - Punto 13.4</h4>
+                                            <div class="code-image-container">
+                                                <img src="./img/js/js/js13.4.png" alt="">
+                                            </div>
+                                        </div>
+                                        <div class="action-buttons" style="margin-top: 20px;">
+                                            <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema13/13.4"
+                                                class="action-btn btn-execute" target="_blank">
+                                                ▶️ Ver Ejecución Punto 13.4
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- CONTENIDO PUNTO 5 -->
+                                <div id="punto-13-5" class="tab-content">
+                                    <div
+                                        style="background: #fafbfc; padding: 25px; border-radius: 10px; margin-top: 20px;">
+                                        <div class="code-image-wrapper">
+                                            <h4>JavaScript - Punto 13.5</h4>
+                                            <div class="code-image-container">
+                                                <img src="./img/js/js/js13.5.png" alt="">
+                                            </div>
+                                        </div>
+                                        <div class="action-buttons" style="margin-top: 20px;">
+                                            <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema13/13.5"
+                                                class="action-btn btn-execute" target="_blank">
+                                                ▶️ Ver Ejecución Punto 13.5
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- CONTENIDO PUNTO 6 -->
+                                <div id="punto-13-6" class="tab-content">
+                                    <div
+                                        style="background: #fafbfc; padding: 25px; border-radius: 10px; margin-top: 20px;">
+                                        <div class="code-image-wrapper">
+                                            <h4>JavaScript - Punto 13.6</h4>
+                                            <div class="code-image-container">
+                                                <img src="./img/js/js/js13.6.png" alt="">
+                                            </div>
+                                        </div>
+                                        <div class="action-buttons" style="margin-top: 20px;">
+                                            <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema13/13.6"
+                                                class="action-btn btn-execute" target="_blank">
+                                                ▶️ Ver Ejecución Punto 13.6
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- CONTENIDO PUNTO 7 -->
+                                <div id="punto-13-7" class="tab-content">
+                                    <div
+                                        style="background: #fafbfc; padding: 25px; border-radius: 10px; margin-top: 20px;">
+                                        <div class="code-image-wrapper">
+                                            <h4>JavaScript - Punto 13.7</h4>
+                                            <div class="code-image-container">
+                                                <img src="./img/js/js/js13.7.png" alt="">
+                                            </div>
+                                        </div>
+                                        <div class="action-buttons" style="margin-top: 20px;">
+                                            <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema13/13.7"
+                                                class="action-btn btn-execute" target="_blank">
+                                                ▶️ Ver Ejecución Punto 13.7
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 14 -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">14</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-js">JavaScript</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- CÓDIGO HTML BASE (común para todos) -->
+                            <div class="code-image-wrapper"
+                                style="background: linear-gradient(135deg, #e8f4f8 0%, #d4e8f0 100%); border: 2px solid #4a90e2;">
+                                <h4 style="color: #1e4d6b;"> Código HTML Base</h4>
+                                <div class="code-image-container">
+                                    <img src="./img/js/html/html14.png" alt="">
+                                </div>
+                            </div>
+
+                            <!-- TABS PARA CADA PUNTO -->
+                            <div style="margin-top: 30px;">
+                                <h3 style="color: #1e4d6b; margin-bottom: 20px; font-size: 22px;"> Puntos del ejercicio:
+                                </h3>
+
+                                <!-- Tabs de navegación entre puntos -->
+                                <div class="code-tabs" style="flex-wrap: wrap;">
+                                    <button class="code-tab active"
+                                        onclick="switchTab(event, 'punto-14-1')">14.1</button>
+                                    <button class="code-tab" onclick="switchTab(event, 'punto-14-2')">14.2</button>
+                                    <button class="code-tab" onclick="switchTab(event, 'punto-14-3')">14.3</button>
+                                </div>
+
+                                <!-- CONTENIDO PUNTO 1 -->
+                                <div id="punto-14-1" class="tab-content active">
+                                    <div
+                                        style="background: #fafbfc; padding: 25px; border-radius: 10px; margin-top: 20px;">
+                                        <div class="code-image-wrapper">
+                                            <h4>JavaScript - Punto 14.1</h4>
+                                            <div class="code-image-container">
+                                                <img src="./img/js/js/js14.1.png" alt="">
+                                            </div>
+                                        </div>
+                                        <div class="action-buttons" style="margin-top: 20px;">
+                                            <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema14/14.1"
+                                                class="action-btn btn-execute" target="_blank">
+                                                ▶️ Ver Ejecución Punto 14.1
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- CONTENIDO PUNTO 2 -->
+                                <div id="punto-14-2" class="tab-content">
+                                    <div
+                                        style="background: #fafbfc; padding: 25px; border-radius: 10px; margin-top: 20px;">
+                                        <div class="code-image-wrapper">
+                                            <h4>JavaScript - Punto 14.2</h4>
+                                            <div class="code-image-container">
+                                                <img src="./img/js/js/js14.2.png" alt="">
+                                            </div>
+                                        </div>
+                                        <div class="action-buttons" style="margin-top: 20px;">
+                                            <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema14/14.2"
+                                                class="action-btn btn-execute" target="_blank">
+                                                ▶️ Ver Ejecución Punto 14.2
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- CONTENIDO PUNTO 3 -->
+                                <div id="punto-14-3" class="tab-content">
+                                    <div
+                                        style="background: #fafbfc; padding: 25px; border-radius: 10px; margin-top: 20px;">
+                                        <div class="code-image-wrapper">
+                                            <h4>JavaScript - Punto 14.3</h4>
+                                            <div class="code-image-container">
+                                                <img src="./img/js/js/js14.3.png" alt="">
+                                            </div>
+                                        </div>
+                                        <div class="action-buttons" style="margin-top: 20px;">
+                                            <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema14/14.3"
+                                                class="action-btn btn-execute" target="_blank">
+                                                ▶️ Ver Ejecución Punto 14.3
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 15 -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">15</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-js">JavaScript</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- CÓDIGO HTML BASE (común para todos) -->
+                            <div class="code-image-wrapper"
+                                style="background: linear-gradient(135deg, #e8f4f8 0%, #d4e8f0 100%); border: 2px solid #4a90e2;">
+                                <h4 style="color: #1e4d6b;"> Código HTML Base</h4>
+                                <div class="code-image-container">
+                                    <img src="./img/js/html/html15.png" alt="">
+                                </div>
+                            </div>
+
+                            <!-- TABS PARA CADA PUNTO -->
+                            <div style="margin-top: 30px;">
+                                <h3 style="color: #1e4d6b; margin-bottom: 20px; font-size: 22px;"> Puntos del ejercicio:
+                                </h3>
+
+                                <!-- Tabs de navegación entre puntos -->
+                                <div class="code-tabs" style="flex-wrap: wrap;">
+                                    <button class="code-tab active"
+                                        onclick="switchTab(event, 'punto-15-1')">15.1</button>
+                                    <button class="code-tab" onclick="switchTab(event, 'punto-15-2')">15.2</button>
+                                    <button class="code-tab" onclick="switchTab(event, 'punto-15-3')">15.3</button>
+                                    <button class="code-tab" onclick="switchTab(event, 'punto-15-4')">15.4</button>
+                                    <button class="code-tab" onclick="switchTab(event, 'punto-15-5')">15.5</button>
+                                    <button class="code-tab" onclick="switchTab(event, 'punto-15-6')">15.6</button>
+                                    <button class="code-tab" onclick="switchTab(event, 'punto-15-7')">15.7</button>
+                                    <button class="code-tab" onclick="switchTab(event, 'punto-15-8')">15.8</button>
+                                </div>
+
+                                <!-- CONTENIDO PUNTO 1 -->
+                                <div id="punto-15-1" class="tab-content active">
+                                    <div
+                                        style="background: #fafbfc; padding: 25px; border-radius: 10px; margin-top: 20px;">
+                                        <div class="code-image-wrapper">
+                                            <h4>JavaScript - Punto 15.1</h4>
+                                            <div class="code-image-container">
+                                                <img src="./img/js/js/js15.1.png" alt="">
+                                            </div>
+                                        </div>
+                                        <div class="action-buttons" style="margin-top: 20px;">
+                                            <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema15/15.1"
+                                                class="action-btn btn-execute" target="_blank">
+                                                ▶️ Ver Ejecución Punto 15.1
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- CONTENIDO PUNTO 2 -->
+                                <div id="punto-15-2" class="tab-content">
+                                    <div
+                                        style="background: #fafbfc; padding: 25px; border-radius: 10px; margin-top: 20px;">
+                                        <div class="code-image-wrapper">
+                                            <h4>JavaScript - Punto 15.2</h4>
+                                            <div class="code-image-container">
+                                                <img src="./img/js/js/js15.2.png" alt="">
+                                            </div>
+                                        </div>
+                                        <div class="action-buttons" style="margin-top: 20px;">
+                                            <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema15/15.2"
+                                                class="action-btn btn-execute" target="_blank">
+                                                ▶️ Ver Ejecución Punto 15.2
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- CONTENIDO PUNTO 3 -->
+                                <div id="punto-15-3" class="tab-content">
+                                    <div
+                                        style="background: #fafbfc; padding: 25px; border-radius: 10px; margin-top: 20px;">
+                                        <div class="code-image-wrapper">
+                                            <h4>JavaScript - Punto 15.3</h4>
+                                            <div class="code-image-container">
+                                                <img src="./img/js/js/js15.3.png" alt="">
+                                            </div>
+                                        </div>
+                                        <div class="action-buttons" style="margin-top: 20px;">
+                                            <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema15/15.3"
+                                                class="action-btn btn-execute" target="_blank">
+                                                ▶️ Ver Ejecución Punto 15.3
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- CONTENIDO PUNTO 4 -->
+                                <div id="punto-15-4" class="tab-content">
+                                    <div
+                                        style="background: #fafbfc; padding: 25px; border-radius: 10px; margin-top: 20px;">
+                                        <div class="code-image-wrapper">
+                                            <h4>JavaScript - Punto 15.4</h4>
+                                            <div class="code-image-container">
+                                                <img src="./img/js/js/js15.4.png" alt="">
+                                            </div>
+                                        </div>
+                                        <div class="action-buttons" style="margin-top: 20px;">
+                                            <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema15/15.4"
+                                                class="action-btn btn-execute" target="_blank">
+                                                ▶️ Ver Ejecución Punto 15.4
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- CONTENIDO PUNTO 5 -->
+                                <div id="punto-15-5" class="tab-content">
+                                    <div
+                                        style="background: #fafbfc; padding: 25px; border-radius: 10px; margin-top: 20px;">
+                                        <div class="code-image-wrapper">
+                                            <h4>JavaScript - Punto 15.5</h4>
+                                            <div class="code-image-container">
+                                                <img src="./img/js/js/js15.5.png" alt="">
+                                            </div>
+                                        </div>
+                                        <div class="action-buttons" style="margin-top: 20px;">
+                                            <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema15/15.5"
+                                                class="action-btn btn-execute" target="_blank">
+                                                ▶️ Ver Ejecución Punto 15.5
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- CONTENIDO PUNTO 6 -->
+                                <div id="punto-15-6" class="tab-content">
+                                    <div
+                                        style="background: #fafbfc; padding: 25px; border-radius: 10px; margin-top: 20px;">
+                                        <div class="code-image-wrapper">
+                                            <h4>JavaScript - Punto 15.6</h4>
+                                            <div class="code-image-container">
+                                                <img src="./img/js/js/js15.6.png" alt="">
+                                            </div>
+                                        </div>
+                                        <div class="action-buttons" style="margin-top: 20px;">
+                                            <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema15/15.6"
+                                                class="action-btn btn-execute" target="_blank">
+                                                ▶️ Ver Ejecución Punto 15.6
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- CONTENIDO PUNTO 7 -->
+                                <div id="punto-15-7" class="tab-content">
+                                    <div
+                                        style="background: #fafbfc; padding: 25px; border-radius: 10px; margin-top: 20px;">
+                                        <div class="code-image-wrapper">
+                                            <h4>JavaScript - Punto 15.7</h4>
+                                            <div class="code-image-container">
+                                                <img src="./img/js/js/js15.7.png" alt="">
+                                            </div>
+                                        </div>
+                                        <div class="action-buttons" style="margin-top: 20px;">
+                                            <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema15/15.7"
+                                                class="action-btn btn-execute" target="_blank">
+                                                ▶️ Ver Ejecución Punto 15.7
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- CONTENIDO PUNTO 8 -->
+                                <div id="punto-15-8" class="tab-content">
+                                    <div
+                                        style="background: #fafbfc; padding: 25px; border-radius: 10px; margin-top: 20px;">
+                                        <div class="code-image-wrapper">
+                                            <h4>JavaScript - Punto 15.8</h4>
+                                            <div class="code-image-container">
+                                                <img src="./img/js/js/js15.8.png" alt="">
+                                            </div>
+                                        </div>
+                                        <div class="action-buttons" style="margin-top: 20px;">
+                                            <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema15/15.8"
+                                                class="action-btn btn-execute" target="_blank">
+                                                ▶️ Ver Ejecución Punto 15.8
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 16 - HTML + JS -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">16</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 16</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-js">JAVASCRIPT</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Pestañas para mostrar las imágenes del código -->
+                            <div class="code-tabs">
+                                <button class="code-tab active" onclick="switchTab(event, 'html-js-16')">
+                                    HTML</button>
+                                <button class="code-tab" onclick="switchTab(event, 'js-js-16')">JAVASCRIPT</button>
+                            </div>
+
+                            <!-- Imagen del código HTML -->
+                            <div id="html-js-16" class="tab-content active">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <div class="code-image-container">
+                                            <img src="./img/js/html/html16.png" alt="Código HTML">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Imagen del código js -->
+                            <div id="js-js-13" class="tab-content">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <div class="code-image-container">
+                                            <img src="./img/js/js/js16.png" alt="Código JAVASCRIPT">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="action-buttons">
+                                <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema16/16"
+                                    class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 17 -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">17</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 17</div>
+                            </div>
+                        </div>
+
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-js">JavaScript</span>
+                        </div>
+
+                        <div class="expand-icon">▼</div>
+                    </div>
+
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- CÓDIGO HTML BASE -->
+                            <div class="code-image-wrapper">
+                                <h4>Código HTML Base</h4>
+                                <div class="code-image-container">
+                                    <img src="./img/js/html/html17.png" alt="">
+                                </div>
+                            </div>
+
+                            <h3>Puntos del ejercicio:</h3>
+
+                            <!-- NAVEGACIÓN -->
+                            <div class="code-tabs">
+                                <button class="code-tab active" onclick="switchTab(event, 'punto-17-1')">17.1</button>
+                                <button class="code-tab" onclick="switchTab(event, 'punto-17-2')">17.2</button>
+                            </div>
+
+                            <!-- PUNTO 17.1 -->
+                            <div id="punto-17-1" class="tab-content active">
+                                <div class="code-image-wrapper">
+                                    <h4>JavaScript - Punto 17.1</h4>
+                                    <div class="code-image-container">
+                                        <img src="./img/js/js/js17.1.png" alt="">
+                                    </div>
+                                </div>
+
+                                <div class="action-buttons">
+                                    <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema17/17.1"
+                                        class="action-btn btn-execute" target="_blank">
+                                        ▶️ Ver Ejecución Punto 17.1
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- PUNTO 17.2 -->
+                            <div id="punto-17-2" class="tab-content">
+                                <div class="code-image-wrapper">
+                                    <h4>JavaScript - Punto 17.2</h4>
+                                    <div class="code-image-container">
+                                        <img src="./img/js/js/js17.2.png" alt="">
+                                    </div>
+                                </div>
+
+                                <div class="action-buttons">
+                                    <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema17/17.2"
+                                        class="action-btn btn-execute" target="_blank">
+                                        ▶️ Ver Ejecución Punto 17.2
+                                    </a>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 18 -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">18</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 18</div>
+                            </div>
+                        </div>
+
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-js">JavaScript</span>
+                        </div>
+
+                        <div class="expand-icon">▼</div>
+                    </div>
+
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- CÓDIGO HTML BASE -->
+                            <div class="code-image-wrapper">
+                                <h4>Código HTML Base</h4>
+                                <div class="code-image-container">
+                                    <img src="./img/js/html/html18.png" alt="">
+                                </div>
+                            </div>
+
+                            <h3>Puntos del ejercicio:</h3>
+
+                            <!-- NAVEGACIÓN -->
+                            <div class="code-tabs">
+                                <button class="code-tab active" onclick="switchTab(event, 'punto-18-1')">18.1</button>
+                                <button class="code-tab" onclick="switchTab(event, 'punto-18-2')">18.2</button>
+                                <button class="code-tab" onclick="switchTab(event, 'punto-18-3')">18.3</button>
+                                <button class="code-tab" onclick="switchTab(event, 'punto-18-4')">18.4</button>
+                                <button class="code-tab" onclick="switchTab(event, 'punto-18-5')">18.5</button>
+                            </div>
+
+                            <!-- PUNTO 18.1 -->
+                            <div id="punto-18-1" class="tab-content active">
+                                <div class="code-image-wrapper">
+                                    <h4>JavaScript - Punto 18.1</h4>
+                                    <div class="code-image-container">
+                                        <img src="./img/js/js/js18.1.png" alt="">
+                                    </div>
+                                </div>
+
+                                <div class="action-buttons">
+                                    <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema18/18.1"
+                                        class="action-btn btn-execute" target="_blank">
+                                        ▶️ Ver Ejecución Punto 18.1
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- PUNTO 18.2 -->
+                            <div id="punto-18-2" class="tab-content">
+                                <div class="code-image-wrapper">
+                                    <h4>JavaScript - Punto 18.2</h4>
+                                    <div class="code-image-container">
+                                        <img src="./img/js/js/js18.2.png" alt="">
+                                    </div>
+                                </div>
+
+                                <div class="action-buttons">
+                                    <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema18/18.2"
+                                        class="action-btn btn-execute" target="_blank">
+                                        ▶️ Ver Ejecución Punto 18.2
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- PUNTO 18.3 -->
+                            <div id="punto-18-3" class="tab-content">
+                                <div class="code-image-wrapper">
+                                    <h4>JavaScript - Punto 18.3</h4>
+                                    <div class="code-image-container">
+                                        <img src="./img/js/js/js18.3.png" alt="">
+                                    </div>
+                                </div>
+
+                                <div class="action-buttons">
+                                    <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema18/18.3"
+                                        class="action-btn btn-execute" target="_blank">
+                                        ▶️ Ver Ejecución Punto 18.3
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- PUNTO 18.4 -->
+                            <div id="punto-18-4" class="tab-content">
+                                <div class="code-image-wrapper">
+                                    <h4>JavaScript - Punto 18.4</h4>
+                                    <div class="code-image-container">
+                                        <img src="./img/js/js/js18.4.png" alt="">
+                                    </div>
+                                </div>
+
+                                <div class="action-buttons">
+                                    <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema18/18.4"
+                                        class="action-btn btn-execute" target="_blank">
+                                        ▶️ Ver Ejecución Punto 18.4
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- PUNTO 18.5 -->
+                            <div id="punto-18-5" class="tab-content">
+                                <div class="code-image-wrapper">
+                                    <h4>JavaScript - Punto 18.5</h4>
+                                    <div class="code-image-container">
+                                        <img src="./img/js/js/js18.5.png" alt="">
+                                    </div>
+                                </div>
+
+                                <div class="action-buttons">
+                                    <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema18/18.5"
+                                        class="action-btn btn-execute" target="_blank">
+                                        ▶️ Ver Ejecución Punto 18.5
+                                    </a>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 20 -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">20</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 20</div>
+                            </div>
+                        </div>
+
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-js">JavaScript</span>
+                        </div>
+
+                        <div class="expand-icon">▼</div>
+                    </div>
+
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- CÓDIGO HTML BASE -->
+                            <div class="code-image-wrapper">
+                                <h4>Código HTML Base</h4>
+                                <div class="code-image-container">
+                                    <img src="./img/js/html/html20.png" alt="">
+                                </div>
+                            </div>
+
+                            <h3>Puntos del ejercicio:</h3>
+
+                            <!-- NAVEGACIÓN -->
+                            <div class="code-tabs">
+                                <button class="code-tab active" onclick="switchTab(event, 'punto-20-1')">20.1</button>
+                                <button class="code-tab" onclick="switchTab(event, 'punto-20-2')">20.2</button>
+                            </div>
+
+                            <!-- PUNTO 20.1 -->
+                            <div id="punto-20-1" class="tab-content active">
+                                <div class="code-image-wrapper">
+                                    <h4>JavaScript - Punto 20.1</h4>
+                                    <div class="code-image-container">
+                                        <img src="./img/js/js/js20.1.png" alt="">
+                                    </div>
+                                </div>
+
+                                <div class="action-buttons">
+                                    <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema20/20.1"
+                                        class="action-btn btn-execute" target="_blank">
+                                        ▶️ Ver Ejecución Punto 20.1
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- PUNTO 20.2 -->
+                            <div id="punto-20-2" class="tab-content">
+                                <div class="code-image-wrapper">
+                                    <h4>JavaScript - Punto 20.2</h4>
+                                    <div class="code-image-container">
+                                        <img src="./img/js/js/js20.2.png" alt="">
+                                    </div>
+                                </div>
+
+                                <div class="action-buttons">
+                                    <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema20/20.2"
+                                        class="action-btn btn-execute" target="_blank">
+                                        ▶️ Ver Ejecución Punto 20.2
+                                    </a>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 21 -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">21</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 21</div>
+                            </div>
+                        </div>
+
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-js">JavaScript</span>
+                        </div>
+
+                        <div class="expand-icon">▼</div>
+                    </div>
+
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- CÓDIGO HTML BASE -->
+                            <div class="code-image-wrapper">
+                                <h4>Código HTML Base</h4>
+                                <div class="code-image-container">
+                                    <img src="./img/js/html/html21.png" alt="">
+                                </div>
+                            </div>
+
+                            <h3>Puntos del ejercicio:</h3>
+
+                            <!-- NAVEGACIÓN -->
+                            <div class="code-tabs">
+                                <button class="code-tab active" onclick="switchTab(event, 'punto-21-1')">21.1</button>
+                                <button class="code-tab" onclick="switchTab(event, 'punto-21-2')">21.2</button>
+                            </div>
+
+                            <!-- PUNTO 21.1 -->
+                            <div id="punto-21-1" class="tab-content active">
+                                <div class="code-image-wrapper">
+                                    <h4>JavaScript - Punto 21.1</h4>
+                                    <div class="code-image-container">
+                                        <img src="./img/js/js/js21.1.png" alt="">
+                                    </div>
+                                </div>
+
+                                <div class="action-buttons">
+                                    <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema21/21.1"
+                                        class="action-btn btn-execute" target="_blank">
+                                        ▶️ Ver Ejecución Punto 21.1
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- PUNTO 21.2 -->
+                            <div id="punto-21-2" class="tab-content">
+                                <div class="code-image-wrapper">
+                                    <h4>JavaScript - Punto 21.2</h4>
+                                    <div class="code-image-container">
+                                        <img src="./img/js/js/js21.2.png" alt="">
+                                    </div>
+                                </div>
+
+                                <div class="action-buttons">
+                                    <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema21/21.2"
+                                        class="action-btn btn-execute" target="_blank">
+                                        ▶️ Ver Ejecución Punto 21.2
+                                    </a>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 22 -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">22</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 22</div>
+                            </div>
+                        </div>
+
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-js">JavaScript</span>
+                        </div>
+
+                        <div class="expand-icon">▼</div>
+                    </div>
+
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- CÓDIGO HTML BASE -->
+                            <div class="code-image-wrapper">
+                                <h4>Código HTML Base</h4>
+                                <div class="code-image-container">
+                                    <img src="./img/js/html/html22.png" alt="">
+                                </div>
+                            </div>
+
+                            <h3>Puntos del ejercicio:</h3>
+
+                            <!-- NAVEGACIÓN -->
+                            <div class="code-tabs">
+                                <button class="code-tab active" onclick="switchTab(event, 'punto-22-1')">22.1</button>
+                                <button class="code-tab" onclick="switchTab(event, 'punto-22-2')">22.2</button>
+                            </div>
+
+                            <!-- PUNTO 22.1 -->
+                            <div id="punto-22-1" class="tab-content active">
+                                <div class="code-image-wrapper">
+                                    <h4>JavaScript - Punto 22.1</h4>
+                                    <div class="code-image-container">
+                                        <img src="./img/js/js/js22.1.png" alt="">
+                                    </div>
+                                </div>
+
+                                <div class="action-buttons">
+                                    <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema22/22.1"
+                                        class="action-btn btn-execute" target="_blank">
+                                        ▶️ Ver Ejecución Punto 22.1
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- PUNTO 22.2 -->
+                            <div id="punto-22-2" class="tab-content">
+                                <div class="code-image-wrapper">
+                                    <h4>JavaScript - Punto 22.2</h4>
+                                    <div class="code-image-container">
+                                        <img src="./img/js/js/js22.2.png" alt="">
+                                    </div>
+                                </div>
+
+                                <div class="action-buttons">
+                                    <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema22/22.2"
+                                        class="action-btn btn-execute" target="_blank">
+                                        ▶️ Ver Ejecución Punto 22.2
+                                    </a>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 23 -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">23</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 23</div>
+                            </div>
+                        </div>
+
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-js">JavaScript</span>
+                        </div>
+
+                        <div class="expand-icon">▼</div>
+                    </div>
+
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- CÓDIGO HTML BASE -->
+                            <div class="code-image-wrapper">
+                                <h4>Código HTML Base</h4>
+                                <div class="code-image-container">
+                                    <img src="./img/js/html/html23.png" alt="">
+                                </div>
+                            </div>
+
+                            <h3>Puntos del ejercicio:</h3>
+
+                            <!-- NAVEGACIÓN -->
+                            <div class="code-tabs">
+                                <button class="code-tab active" onclick="switchTab(event, 'punto-23-1')">23.1</button>
+                                <button class="code-tab" onclick="switchTab(event, 'punto-23-2')">23.2</button>
+                                <button class="code-tab" onclick="switchTab(event, 'punto-23-3')">23.3</button>
+                                <button class="code-tab" onclick="switchTab(event, 'punto-23-4')">23.4</button>
+                                <button class="code-tab" onclick="switchTab(event, 'punto-23-5')">23.5</button>
+                                <button class="code-tab" onclick="switchTab(event, 'punto-23-6')">23.6</button>
+                                <button class="code-tab" onclick="switchTab(event, 'punto-23-7')">23.7</button>
+                            </div>
+
+                            <!-- PUNTO 23.1 -->
+                            <div id="punto-23-1" class="tab-content active">
+                                <div class="code-image-wrapper">
+                                    <h4>JavaScript - Punto 23.1</h4>
+                                    <div class="code-image-container">
+                                        <img src="./img/js/js/js23.1.png" alt="">
+                                    </div>
+                                </div>
+
+                                <div class="action-buttons">
+                                    <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema23/23.1"
+                                        class="action-btn btn-execute" target="_blank">
+                                        ▶️ Ver Ejecución Punto 23.1
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- PUNTO 23.2 -->
+                            <div id="punto-23-2" class="tab-content">
+                                <div class="code-image-wrapper">
+                                    <h4>JavaScript - Punto 23.2</h4>
+                                    <div class="code-image-container">
+                                        <img src="./img/js/js/js23.2.png" alt="">
+                                    </div>
+                                </div>
+
+                                <div class="action-buttons">
+                                    <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema23/23.2"
+                                        class="action-btn btn-execute" target="_blank">
+                                        ▶️ Ver Ejecución Punto 23.2
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- PUNTO 23.3 -->
+                            <div id="punto-23-3" class="tab-content">
+                                <div class="code-image-wrapper">
+                                    <h4>JavaScript - Punto 23.3</h4>
+                                    <div class="code-image-container">
+                                        <img src="./img/js/js/js23.3.png" alt="">
+                                    </div>
+                                </div>
+
+                                <div class="action-buttons">
+                                    <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema23/23.3"
+                                        class="action-btn btn-execute" target="_blank">
+                                        ▶️ Ver Ejecución Punto 23.3
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- PUNTO 23.4 -->
+                            <div id="punto-23-4" class="tab-content">
+                                <div class="code-image-wrapper">
+                                    <h4>JavaScript - Punto 23.4</h4>
+                                    <div class="code-image-container">
+                                        <img src="./img/js/js/js23.4.png" alt="">
+                                    </div>
+                                </div>
+
+                                <div class="action-buttons">
+                                    <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema23/23.4"
+                                        class="action-btn btn-execute" target="_blank">
+                                        ▶️ Ver Ejecución Punto 23.4
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- PUNTO 23.5 -->
+                            <div id="punto-23-5" class="tab-content">
+                                <div class="code-image-wrapper">
+                                    <h4>JavaScript - Punto 23.5</h4>
+                                    <div class="code-image-container">
+                                        <img src="./img/js/js/js23.5.png" alt="">
+                                    </div>
+                                </div>
+
+                                <div class="action-buttons">
+                                    <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema23/23.5"
+                                        class="action-btn btn-execute" target="_blank">
+                                        ▶️ Ver Ejecución Punto 23.5
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- PUNTO 23.6 -->
+                            <div id="punto-23-6" class="tab-content">
+                                <div class="code-image-wrapper">
+                                    <h4>JavaScript - Punto 23.6</h4>
+                                    <div class="code-image-container">
+                                        <img src="./img/js/js/js23.6.png" alt="">
+                                    </div>
+                                </div>
+
+                                <div class="action-buttons">
+                                    <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema23/23.6"
+                                        class="action-btn btn-execute" target="_blank">
+                                        ▶️ Ver Ejecución Punto 23.6
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- PUNTO 23.7 -->
+                            <div id="punto-23-7" class="tab-content">
+                                <div class="code-image-wrapper">
+                                    <h4>JavaScript - Punto 23.7</h4>
+                                    <div class="code-image-container">
+                                        <img src="./img/js/js/js23.7.png" alt="">
+                                    </div>
+                                </div>
+
+                                <div class="action-buttons">
+                                    <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema23/23.7"
+                                        class="action-btn btn-execute" target="_blank">
+                                        ▶️ Ver Ejecución Punto 23.7
+                                    </a>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 24 - HTML + JS -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">24</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 24</div>
+                            </div>
+                        </div>
+
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-js">JAVASCRIPT</span>
+                        </div>
+
+                        <div class="expand-icon">▼</div>
+                    </div>
+
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Pestañas para mostrar las imágenes del código -->
+                            <div class="code-tabs">
+                                <button class="code-tab active" onclick="switchTab(event, 'html-js-24')">HTML</button>
+                                <button class="code-tab" onclick="switchTab(event, 'js-js-24')">JAVASCRIPT</button>
+                            </div>
+
+                            <!-- Imagen del código HTML -->
+                            <div id="html-js-24" class="tab-content active">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <div class="code-image-container">
+                                            <img src="./img/js/html/html24.png" alt="Código HTML">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Imagen del código JS -->
+                            <div id="js-js-24" class="tab-content">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <div class="code-image-container">
+                                            <img src="./img/js/js/js24.png" alt="Código JAVASCRIPT">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="action-buttons">
+                                <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema24/24"
+                                    class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 25 -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">25</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 25</div>
+                            </div>
+                        </div>
+
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-js">JavaScript</span>
+                        </div>
+
+                        <div class="expand-icon">▼</div>
+                    </div>
+
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- CÓDIGO HTML BASE -->
+                            <div class="code-image-wrapper">
+                                <h4>Código HTML Base</h4>
+                                <div class="code-image-container">
+                                    <img src="./img/js/html/html25.png" alt="">
+                                </div>
+                            </div>
+
+                            <h3>Puntos del ejercicio:</h3>
+
+                            <!-- NAVEGACIÓN -->
+                            <div class="code-tabs">
+                                <button class="code-tab active" onclick="switchTab(event, 'punto-25-1')">25.1</button>
+                                <button class="code-tab" onclick="switchTab(event, 'punto-25-2')">25.2</button>
+                                <button class="code-tab" onclick="switchTab(event, 'punto-25-3')">25.3</button>
+                            </div>
+
+                            <!-- PUNTO 25.1 -->
+                            <div id="punto-25-1" class="tab-content active">
+                                <div class="code-image-wrapper">
+                                    <h4>JavaScript - Punto 25.1</h4>
+                                    <div class="code-image-container">
+                                        <img src="./img/js/js/js25.1.png" alt="">
+                                    </div>
+                                </div>
+
+                                <div class="action-buttons">
+                                    <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema25/25.1"
+                                        class="action-btn btn-execute" target="_blank">
+                                        ▶️ Ver Ejecución Punto 25.1
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- PUNTO 25.2 -->
+                            <div id="punto-25-2" class="tab-content">
+                                <div class="code-image-wrapper">
+                                    <h4>JavaScript - Punto 25.2</h4>
+                                    <div class="code-image-container">
+                                        <img src="./img/js/js/js25.2.png" alt="">
+                                    </div>
+                                </div>
+
+                                <div class="action-buttons">
+                                    <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema25/25.2"
+                                        class="action-btn btn-execute" target="_blank">
+                                        ▶️ Ver Ejecución Punto 25.2
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- PUNTO 25.3 -->
+                            <div id="punto-25-3" class="tab-content">
+                                <div class="code-image-wrapper">
+                                    <h4>JavaScript - Punto 25.3</h4>
+                                    <div class="code-image-container">
+                                        <img src="./img/js/js/js25.3.png" alt="">
+                                    </div>
+                                </div>
+
+                                <div class="action-buttons">
+                                    <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema25/25.3"
+                                        class="action-btn btn-execute" target="_blank">
+                                        ▶️ Ver Ejecución Punto 25.3
+                                    </a>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 26 - HTML + JS -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">26</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 26</div>
+                            </div>
+                        </div>
+
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-js">JAVASCRIPT</span>
+                        </div>
+
+                        <div class="expand-icon">▼</div>
+                    </div>
+
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Pestañas para mostrar las imágenes del código -->
+                            <div class="code-tabs">
+                                <button class="code-tab active" onclick="switchTab(event, 'html-js-26')">HTML</button>
+                                <button class="code-tab" onclick="switchTab(event, 'js-js-26')">JAVASCRIPT</button>
+                            </div>
+
+                            <!-- Imagen del código HTML -->
+                            <div id="html-js-26" class="tab-content active">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <div class="code-image-container">
+                                            <img src="./img/js/html/html26.png" alt="Código HTML">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Imagen del código JS -->
+                            <div id="js-js-26" class="tab-content">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <div class="code-image-container">
+                                            <img src="./img/js/js/js26.png" alt="Código JAVASCRIPT">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="action-buttons">
+                                <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema26/26"
+                                    class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 27 -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">27</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 27</div>
+                            </div>
+                        </div>
+
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-js">JavaScript</span>
+                        </div>
+
+                        <div class="expand-icon">▼</div>
+                    </div>
+
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- CÓDIGO HTML BASE -->
+                            <div class="code-image-wrapper">
+                                <h4>Código HTML Base</h4>
+                                <div class="code-image-container">
+                                    <img src="./img/js/html/html27.png" alt="">
+                                </div>
+                            </div>
+
+                            <h3>Puntos del ejercicio:</h3>
+
+                            <!-- NAVEGACIÓN -->
+                            <div class="code-tabs">
+                                <button class="code-tab active" onclick="switchTab(event, 'punto-27-1')">27.1</button>
+                                <button class="code-tab" onclick="switchTab(event, 'punto-27-2')">27.2</button>
+                                <button class="code-tab" onclick="switchTab(event, 'punto-27-3')">27.3</button>
+                                <button class="code-tab" onclick="switchTab(event, 'punto-27-4')">27.4</button>
+                            </div>
+
+                            <!-- PUNTO 27.1 -->
+                            <div id="punto-27-1" class="tab-content active">
+                                <div class="code-image-wrapper">
+                                    <h4>JavaScript - Punto 27.1</h4>
+                                    <div class="code-image-container">
+                                        <img src="./img/js/js/js27.1.png" alt="">
+                                    </div>
+                                </div>
+
+                                <div class="action-buttons">
+                                    <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema27/27.1"
+                                        class="action-btn btn-execute" target="_blank">
+                                        ▶️ Ver Ejecución Punto 27.1
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- PUNTO 27.2 -->
+                            <div id="punto-27-2" class="tab-content">
+                                <div class="code-image-wrapper">
+                                    <h4>JavaScript - Punto 27.2</h4>
+                                    <div class="code-image-container">
+                                        <img src="./img/js/js/js27.2.png" alt="">
+                                    </div>
+                                </div>
+
+                                <div class="action-buttons">
+                                    <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema27/27.2"
+                                        class="action-btn btn-execute" target="_blank">
+                                        ▶️ Ver Ejecución Punto 27.2
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- PUNTO 27.3 -->
+                            <div id="punto-27-3" class="tab-content">
+                                <div class="code-image-wrapper">
+                                    <h4>JavaScript - Punto 27.3</h4>
+                                    <div class="code-image-container">
+                                        <img src="./img/js/js/js27.3.png" alt="">
+                                    </div>
+                                </div>
+
+                                <div class="action-buttons">
+                                    <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema27/27.3"
+                                        class="action-btn btn-execute" target="_blank">
+                                        ▶️ Ver Ejecución Punto 27.3
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- PUNTO 27.4 -->
+                            <div id="punto-27-4" class="tab-content">
+                                <div class="code-image-wrapper">
+                                    <h4>JavaScript - Punto 27.4</h4>
+                                    <div class="code-image-container">
+                                        <img src="./img/js/js/js27.4.png" alt="">
+                                    </div>
+                                </div>
+
+                                <div class="action-buttons">
+                                    <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema27/27.4"
+                                        class="action-btn btn-execute" target="_blank">
+                                        ▶️ Ver Ejecución Punto 27.4
+                                    </a>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 28 - HTML + JS -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">28</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 28</div>
+                            </div>
+                        </div>
+
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-js">JAVASCRIPT</span>
+                        </div>
+
+                        <div class="expand-icon">▼</div>
+                    </div>
+
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Pestañas -->
+                            <div class="code-tabs">
+                                <button class="code-tab active" onclick="switchTab(event, 'html-js-28')">HTML</button>
+                                <button class="code-tab" onclick="switchTab(event, 'js-js-28')">JAVASCRIPT</button>
+                            </div>
+
+                            <!-- Código HTML -->
+                            <div id="html-js-28" class="tab-content active">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <div class="code-image-container">
+                                            <img src="./img/js/html/html28.png" alt="Código HTML">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Código JS -->
+                            <div id="js-js-28" class="tab-content">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <div class="code-image-container">
+                                            <img src="./img/js/js/js28.png" alt="Código JAVASCRIPT">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="action-buttons">
+                                <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema28/28"
+                                    class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 29 - HTML + JS -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">29</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 29</div>
+                            </div>
+                        </div>
+
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-js">JAVASCRIPT</span>
+                        </div>
+
+                        <div class="expand-icon">▼</div>
+                    </div>
+
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Pestañas -->
+                            <div class="code-tabs">
+                                <button class="code-tab active" onclick="switchTab(event, 'html-js-29')">HTML</button>
+                                <button class="code-tab" onclick="switchTab(event, 'js-js-29')">JAVASCRIPT</button>
+                            </div>
+
+                            <!-- Código HTML -->
+                            <div id="html-js-29" class="tab-content active">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <div class="code-image-container">
+                                            <img src="./img/js/html/html29.png" alt="Código HTML">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Código JS -->
+                            <div id="js-js-29" class="tab-content">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <div class="code-image-container">
+                                            <img src="./img/js/js/js29.png" alt="Código JAVASCRIPT">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="action-buttons">
+                                <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema29/29"
+                                    class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 30 - HTML + JS -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">30</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio 30</div>
+                            </div>
+                        </div>
+
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                            <span class="tag tag-js">JAVASCRIPT</span>
+                        </div>
+
+                        <div class="expand-icon">▼</div>
+                    </div>
+
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Pestañas -->
+                            <div class="code-tabs">
+                                <button class="code-tab active" onclick="switchTab(event, 'html-js-30')">HTML</button>
+                                <button class="code-tab" onclick="switchTab(event, 'js-js-30')">JAVASCRIPT</button>
+                            </div>
+
+                            <!-- Código HTML -->
+                            <div id="html-js-30" class="tab-content active">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <div class="code-image-container">
+                                            <img src="./img/js/html/html30.png" alt="Código HTML">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Código JS -->
+                            <div id="js-js-30" class="tab-content">
+                                <div class="code-images-grid one-column">
+                                    <div class="code-image-wrapper">
+                                        <div class="code-image-container">
+                                            <img src="./img/js/js/js30.png" alt="Código JAVASCRIPT">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="action-buttons">
+                                <a href="https://web-development-uta-2025.netlify.app/exercises-js/problema30/30"
+                                    class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 31 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">31</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Eventos onFocus y onBlur</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/js/html/html31.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/js/3/31.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 32 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">32</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Eventos onMouseOver y onMouseOut </div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/js/html/html32.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/js/3/32.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 33 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">33</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Evento onLoad</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/js/html/html33.html.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/js/3/33.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 34 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">34</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">El objeto window</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/js/html/html34.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/js/3/34.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 35 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">35</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Propiedad location del objeto window</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/js/html/html35.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/js/3/35.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 37 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">37</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Propiedad screen del objeto window</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/js/html/html37.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/js/3/37.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 38 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">38</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Propiedad navigator del objeto window</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/js/html/html38.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/js/3/38.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EJERCICIO 40 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">40</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">POO en JS</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/js/html/html40.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/js/3/40.html" class="action-btn btn-execute"
+                                    target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+
+
+        <!-- Sección: Revista Digital JavaScript -->
+        <div id="revista-js" class="content-page" style="background: #f8f9fa;">
+            <h2>📖 Revista Digital JavaScript</h2>
+            <p style="color: #666; margin-bottom: 30px;">
+                Explora está revista digital interactiva sobre JavaScript y programación web moderna.
+            </p>
+
+            <div class="topic-box" style="background: white;">
+                <h3>Revista: Etiquetas de  JavaScript</h3>
+                <p style="margin-bottom: 20px;">
+                    Una revista digital que habla sobre etiquetas dentro de HTML que pueden ser modificadas con elementos de JavaScript.
+                </p>
+
+                <!-- Contenedor del iframe -->
+                <div class="iframe-container">
+                    <iframe src="https://online.fliphtml5.com/qkigw/tapp/?classId=49dded09-8986-4d72-86f5-6e8cf2db608f&assignmentId=0bd8840f-15be-4e51-95d2-250897667bb5&submissionId=a79d713b-a62b-1917-2167-bd4cbecd2805#p=1" title="Revista Digital JavaScript" allowfullscreen>
+                    </iframe>
+                </div>
+
+                <p style="margin-top: 20px; text-align: center;">
+                    <a href="https://online.fliphtml5.com/qkigw/tapp/?classId=49dded09-8986-4d72-86f5-6e8cf2db608f&assignmentId=0bd8840f-15be-4e51-95d2-250897667bb5&submissionId=a79d713b-a62b-1917-2167-bd4cbecd2805#p=1" target="_blank"
+                        style="display: inline-flex; padding: 12px 24px; background: linear-gradient(135deg, #4a90e2 0%, #357abd 100%); color: white; text-decoration: none; border-radius: 8px; font-weight: 600; transition: all 0.3s ease;">
+                        🔗 Abrir revista en pantalla completa
+                    </a>
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-info">
+                <h3>Luis Fernando Hernández Medina</h3>
+                <p><strong>Email:</strong> <a href="mailto:hdzl8194@gmail.com">hdzl8194@gmail.com</a></p>
+                <p><strong>Materia:</strong> Aplicaciones Web</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 Proyecto Final - Aplicaciones Web. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>

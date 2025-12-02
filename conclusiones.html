@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conclusiones - Aplicaciones Web</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <button class="menu-toggle" onclick="toggleSidebar()">☰</button>
+
+    <!-- Sidebar de navegación -->
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-logo">
+            <div class="sidebar-logo-icon">📄</div>
+            <div class="sidebar-title">Proyecto Final del Curso</div>
+        </div>
+
+        <a href="index.html" class="nav-item">Inicio</a>
+
+        <div class="nav-item has-submenu" onclick="toggleSubmenu(this)">
+            I. Introducción al desarrollo web
+        </div>
+        <div class="submenu">
+            <a href="introduccion.html" class="submenu-item">Introducción</a>
+        </div>
+
+        <div class="nav-item has-submenu open" onclick="toggleSubmenu(this)">
+            II. Desarrollo del Front end
+        </div>
+        <div class="submenu">
+            <a href="html.html" class="submenu-item">HTML</a>
+            <a href="css.html" class="submenu-item">CSS</a>
+
+        </div>
+
+        <div class="nav-item has-submenu" onclick="toggleSubmenu(this)">
+            III. Desarrollo del Back end
+        </div>
+        <div class="submenu">
+            <a href="javascript.html" class="submenu-item">JavaScript</a>
+            <a href="exposiciones1.html" class="submenu-item">Exposiciones Unidad 3</a>
+        </div>
+
+
+        <div class="nav-item has-submenu" onclick="toggleSubmenu(this)">
+            IV. Publicación de aplicaciones web
+        </div>
+        <div class="submenu">
+            <a href="exposiciones2.html" class="submenu-item">Exposiciones Unidad 4</a>
+        </div>
+
+        <div class="nav-item has-submenu" onclick="toggleSubmenu(this)">
+            V. Proyecto final
+        </div>
+        <div class="submenu">
+            <a href="proyecto-kanban.html" class="submenu-item active">Proyecto Kanban</a>
+            </div>
+
+        <a href="conclusiones.html" class="nav-item">Conclusiones</a>
+
+            
+        </div>
+
+    <!-- Contenido principal -->
+    <div class="main-content">
+        <div class="content-page">
+            <h2>Conclusiones</h2>
+
+            <h3>Resumen del Curso</h3>
+            <p>
+                A lo largo de este curso de Aplicaciones Web, hemos explorado los aspectos fundamentales
+                del desarrollo web moderno, desde los conceptos básicos hasta técnicas avanzadas de
+                implementación y despliegue.
+            </p>
+
+            <div class="topic-box">
+                <h3>Competencias Adquiridas</h3>
+                <ul>
+                    <li>Comprensión sólida de la arquitectura cliente-servidor</li>
+                    <li>Dominio de tecnologías frontend (HTML5, CSS3, JavaScript)</li>
+                    <li>Conocimiento de frameworks y librerías modernas</li>
+                    <li>Capacidad para desarrollar aplicaciones web funcionales</li>
+                    <li>Implementación de mejores prácticas de desarrollo</li>
+                </ul>
+            </div>
+
+            <h3>Importancia del Desarrollo Web</h3>
+            <p>
+                El desarrollo web es una disciplina en constante evolución que juega un papel fundamental
+                en la transformación digital de las empresas y la sociedad. Las aplicaciones web son la
+                columna vertebral de la economía digital moderna.
+            </p>
+
+            <div class="topic-box">
+                <h3>Aprendizajes Clave</h3>
+                <ul>
+                    <li><strong>Estructura y Semántica:</strong> La importancia de escribir HTML semántico y bien
+                        estructurado</li>
+                    <li><strong>Diseño Visual:</strong> Cómo CSS transforma la apariencia y experiencia de usuario</li>
+                    <li><strong>Interactividad:</strong> El poder de JavaScript para crear experiencias dinámicas</li>
+                    <li><strong>Buenas Prácticas:</strong> Código limpio, comentado y mantenible</li>
+                    <li><strong>Responsive Design:</strong> Adaptabilidad a diferentes dispositivos</li>
+                </ul>
+            </div>
+
+            <h3>Reflexión Final</h3>
+            <p>
+                El desarrollo de aplicaciones web es tanto un arte como una ciencia. Requiere creatividad
+                para diseñar experiencias de usuario excepcionales y habilidades técnicas sólidas para
+                implementarlas de manera eficiente y segura.
+            </p>
+            <p>
+                Con dedicación y práctica continua, los conocimientos adquiridos en este curso permiten
+                crear aplicaciones web robustas, escalables y de alto impacto. El aprendizaje en tecnología
+                nunca termina: mantén la curiosidad, sigue experimentando y nunca dejes de construir.
+            </p>
+
+            <div class="topic-box">
+                <h3>Próximos Pasos</h3>
+                <ul>
+                    <li>Continuar practicando con proyectos personales</li>
+                    <li>Explorar frameworks modernos como React, Vue o Angular</li>
+                    <li>Aprender sobre desarrollo backend y bases de datos</li>
+                    <li>Mantenerse actualizado con las últimas tecnologías web</li>
+                    <li>Participar en comunidades de desarrolladores</li>
+                    <li>Contribuir a proyectos open source</li>
+                </ul>
+            </div>
+
+            <p style="text-align: center; font-size: 18px; color: #4a90e2; font-weight: 600; margin-top: 40px;">
+                ¡El futuro del desarrollo web está en tus manos! 🚀
+            </p>
+
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-info">
+                <h3>Luis Fernando Hernández Medina</h3>
+                <p><strong>Email:</strong> <a href="mailto:hdzl8194@gmail.com">hdzl8194@gmail.com</a></p>
+                <p><strong>Materia:</strong> Aplicaciones Web</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 Proyecto Final - Aplicaciones Web. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>

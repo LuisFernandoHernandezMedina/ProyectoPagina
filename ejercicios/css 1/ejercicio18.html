@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 18</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        
+        .estructurados {
+            list-style-type: square;
+            color: #e74c3c;
+            background-color: #fadbd8;
+            padding: 20px;
+            border-left: 4px solid #e74c3c;
+        }
+        
+        .orientados-objetos {
+            list-style-type: circle;
+            color: #3498db;
+            background-color: #d6eaf8;
+            padding: 20px;
+            border-left: 4px solid #3498db;
+        }
+        
+        .lista-inside {
+            list-style-position: inside;
+            background-color: #d5f4e6;
+            border: 2px solid #27ae60;
+            padding: 10px;
+            margin-bottom: 20px;
+        }
+        
+        .lista-outside {
+            list-style-position: outside;
+            background-color: #fdebd0;
+            border: 2px solid #f39c12;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Problema 1: Lenguajes de Programación</h2>
+    
+    <h3>Lenguajes Estructurados</h3>
+    <ul class="estructurados">
+        <li>Pascal</li>
+        <li>C</li>
+    </ul>
+    
+    <h3>Lenguajes Orientados a Objetos</h3>
+    <ul class="orientados-objetos">
+        <li>C++</li>
+        <li>Java</li>
+        <li>C#</li>
+    </ul>
+    
+    <hr>
+    
+    <h2>Problema 2: list-style-position</h2>
+    
+    <h3>Lista con position: inside</h3>
+    <ul class="lista-inside">
+        <li>La viñeta está DENTRO del área de contenido</li>
+        <li>El texto se alinea con la viñeta</li>
+        <li>Nota cómo el fondo verde cubre también las viñetas</li>
+    </ul>
+    
+    <h3>Lista con position: outside (default)</h3>
+    <ul class="lista-outside">
+        <li>La viñeta está FUERA del área de contenido</li>
+        <li>El texto comienza después de la viñeta</li>
+        <li>El fondo naranja NO cubre las viñetas</li>
+    </ul>
+</body>
+</html>

@@ -1,0 +1,1166 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desarrollo Frontend - Aplicaciones Web</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <button class="menu-toggle" onclick="toggleSidebar()">☰</button>
+
+    <!-- Sidebar de navegación -->
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-logo">
+            <div class="sidebar-logo-icon">📄</div>
+            <div class="sidebar-title">Proyecto Final del Curso</div>
+        </div>
+
+        <a href="index.html" class="nav-item">Inicio</a>
+
+        <div class="nav-item has-submenu" onclick="toggleSubmenu(this)">
+            I. Introducción al desarrollo web
+        </div>
+        <div class="submenu">
+            <a href="introduccion.html" class="submenu-item">Unidad I</a>
+        </div>
+
+        <div class="nav-item has-submenu open" onclick="toggleSubmenu(this)">
+            II. Desarrollo del Front end
+        </div>
+        <div class="submenu open">
+            <a href="html.html" class="submenu-item">HTML</a>
+            <div class="submenu-level-2">
+                <a href="#desarrollo" class="submenu-item-2">Desarrollo HTML</a>
+                <a href="#ejercicios" class="submenu-item-2">Ejercicios Prácticos</a>
+                <a href="#tabla-periodica" class="submenu-item-2">Tabla Periódica HTML</a>
+            </div>
+            <a href="css.html" class="submenu-item">CSS</a>
+
+        </div>
+
+        <div class="nav-item has-submenu" onclick="toggleSubmenu(this)">
+            III. Desarrollo del Back end
+        </div>
+        <div class="submenu">
+            <a href="javascript.html" class="submenu-item">JavaScript</a>
+            <a href="exposiciones1.html" class="submenu-item">Exposiciones Unidad 3</a>
+        </div>
+
+
+        <div class="nav-item has-submenu" onclick="toggleSubmenu(this)">
+            IV. Publicación de aplicaciones web
+        </div>
+        <div class="submenu">
+            <a href="exposiciones2.html" class="submenu-item">Exposiciones Unidad 4</a>
+        </div>
+
+        <div class="nav-item has-submenu" onclick="toggleSubmenu(this)">
+            V. Proyecto final
+        </div>
+        <div class="submenu">
+            <a href="proyecto-kanban.html" class="submenu-item active">Proyecto Kanban</a>
+            </div>
+
+        <a href="conclusiones.html" class="nav-item">Conclusiones</a>
+
+            
+        </div>
+
+    <!-- Contenido principal -->
+    <div class="main-content">
+        <div id="desarrollo" class="content-page">
+            <h2>Desarrollo HTML</h2>
+
+            <h3>¿Qué es HTML?</h3>
+            <p>
+                <strong>HTML</strong> (<em>HyperText Markup Language</em>) es el lenguaje con el que
+                se define la estructura básica de una página web. A través de etiquetas, HTML organiza
+                el contenido en elementos como títulos, párrafos, imágenes, enlaces o listas. Cada parte
+                visible de un sitio web —el texto, las imágenes o los botones— se construye primero con
+                HTML, que actúa como el esqueleto del sitio antes de aplicar estilos o funciones adicionales.
+            </p>
+            <p>
+                Las etiquetas se escriben entre signos de menor y mayor (&lt;&gt;) y la mayoría tienen
+                una etiqueta de apertura y otra de cierre.
+            </p>
+        </div>
+
+        <div id="ejercicios" class="exercises-section">
+            <h2>💻 Ejercicios Prácticos de HTML</h2>
+            <p style="color: #666; font-size: 16px; margin-bottom: 40px;">
+                Practica con estos ejercicios. Haz clic en cada tarjeta para ver el código y acceder a la ejecución.
+            </p>
+
+            <!-- Lista de Ejercicios -->
+            <div class="exercises-list">
+
+<!-- EJERCICIO 1 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">01</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Conceptos básicos</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/html/html1.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/html 1/Conceptos Basicos 1.html" class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+<!-- EJERCICIO 2 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">02</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Conceptos básicos 2</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/html/html2.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/html 1/Conceptos Basicos 2.html" class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+<!-- EJERCICIO 3 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">03</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Conceptos básicos 3</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/html/html3.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="ejercicios/html 1/Conceptos Basicos 3.html" class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+<!-- EJERCICIO 4 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">04</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Conceptos básicos 4</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/html/html4.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/html 1/Conceptos Basicos 4.html" class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+<!-- EJERCICIO 5 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">05</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Conceptos básicos 5</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/html/html5.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/html 1/Conceptos Basicos 5.html" class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+<!-- EJERCICIO 6- Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">06</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio de listas</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/html/html6.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/html 1/EjercicioListas1.html" class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+<!-- EJERCICIO 7 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">07</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio de listas 2</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/html/html7.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/html 1/EjercicioListas2.html" class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+<!-- EJERCICIO 8 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">08</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Ejercicio de enlace</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/html/html8.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/html 1/EjerciciosEnlace.html" class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+<!-- EJERCICIO 9 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">09</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Formulario</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/html/html9.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/html 2/formulario.html" class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+<!-- EJERCICIO 10 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">10</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Formulario 2</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/html/html10.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/html 2/formulario2.html" class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+<!-- EJERCICIO 11 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">11</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Formulario HTML5</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/html/html11.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/html 2/Formularios(HTML5).html" class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+<!-- EJERCICIO 12 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">12</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Tabla</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/html/html12.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/html 2/Tabla.html" class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+<!-- EJERCICIO 13 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">13</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Tabla 2</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/html/html13.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/html 2/tablas2.html" class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+<!-- EJERCICIO 14 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">14</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Nuevo formulario</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/html/html14.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/html 3/formularios1.html" class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+<!-- EJERCICIO 15 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">15</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Nuevo formulario 2</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/html/html15.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/html 3/formularios2.html" class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+<!-- EJERCICIO 16 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">16</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Nuevo formulario 3</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/html/html16.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/html 3/formularios3.html" class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+<!-- EJERCICIO 17 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">17</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Nueva tabla</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/html/html17.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/html 3/tablas.html" class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+<!-- EJERCICIO 18 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">18</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Nueva tabla 2</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/html/html18.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/html 3/tablas2.html" class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+<!-- EJERCICIO 19 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">19</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Nueva tabla 3</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/html/html19.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/html 3/tablas3.html" class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+<!-- EJERCICIO 20 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">21</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Nueva tabla 4</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/html/html20.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/html 3/tablas4.html" class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+<!-- EJERCICIO 21 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">21</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Nueva tabla 5</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/html/html21.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/html 3/tablas5.html" class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+<!-- EJERCICIO 22 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">22</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Nueva tabla 6</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/html/html22.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/html 3/tablas6.html" class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+<!-- EJERCICIO 23 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">23</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Nueva tabla 7</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/html/html23.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/html 3/tablas7.html" class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+<!-- EJERCICIO 24 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">24</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Nueva tabla 8</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/html/html24.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/html 3/tablas8.html" class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+<!-- EJERCICIO 25 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">25</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Nueva tabla 9</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/html/html25.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/html 3/tablas9.html" class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+<!-- EJERCICIO 26 - Solo HTML -->
+                <div class="exercise-item">
+                    <div class="exercise-header" onclick="toggleExercise(this)">
+                        <div class="exercise-left">
+                            <div class="exercise-number">26</div>
+                            <div class="exercise-info">
+                                <div class="exercise-title">Nueva tabla 10</div>
+                            </div>
+                        </div>
+                        <div class="exercise-tags">
+                            <span class="tag tag-html">HTML</span>
+                        </div>
+                        <div class="expand-icon">▼</div>
+                    </div>
+                    <div class="exercise-content">
+                        <div class="exercise-inner">
+
+                            <!-- Imagen del código HTML -->
+                            <div class="code-image-wrapper">
+                                <h4>HTML</h4>
+                                <div class="code-image-container">
+                                    <!-- Aquí va tu imagen -->
+                                    <div class="code-image-placeholder">
+                                        <img src="./img/html/html26.png" alt="Código HTML Ejercicio 1">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de acción -->
+                            <div class="action-buttons">
+                                <a href="./ejercicios/html 3/" class="action-btn btn-execute" target="_blank">
+                                    ▶️ Ver Ejecución
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+
+
+        <!-- Sección: Tabla Periódica HTML -->
+        <div id="tabla-periodica" class="content-page">
+            <h2>🧪 Tabla Periódica de HTML</h2>
+
+            <div class="topic-box">
+                <h3>Proyecto: Tabla Periódica de Elementos HTML</h3>
+                <p>
+                    Este proyecto presenta una tabla periódica interactiva que muestra los principales
+                    etiquetas y conceptos de HTML organizados de manera visual y didáctica,
+                    similar a la tabla periódica de elementos químicos.
+                </p>
+
+                <h4 style="color: #2c5d7e; margin-top: 25px; margin-bottom: 15px;">Características del proyecto:</h4>
+                <ul style="margin-left: 25px; margin-bottom: 20px;">
+                    <li>Organización visual de propiedades HTML por categorías</li>
+                    <li>Interactividad al hacer hover sobre cada elemento</li>
+                    <li>Información detallada de etiqueta</li>
+                    <li>Diseño responsive que se adapta a diferentes pantallas</li>
+                </ul>
+
+                <div
+                    style="background: linear-gradient(135deg, #e8f4f8 0%, #d4e8f0 100%); padding: 30px; border-radius: 12px; text-align: center; margin: 30px 0;">
+                    <div style="font-size: 64px; margin-bottom: 15px;">⚛️</div>
+                    <h3 style="color: #1e4d6b; margin-bottom: 15px;">Explora la Tabla Periódica HTML</h3>
+                    <p style="color: #2c5d7e; margin-bottom: 25px;">
+                        Un proyecto interactivo que te ayudará a entender mejor la organización
+                        y clasificación de las etiquetas HTML.
+                    </p>
+                    <a href="https://tablaperiodica-proyecto.netlify.app/" target="_blank"
+                        class="action-btn btn-execute"
+                        style="display: inline-flex; text-decoration: none; font-size: 18px; padding: 16px 32px;">
+                        🚀 Ver Tabla Periódica HTML
+                    </a>
+                </div>
+
+                <h4 style="color: #2c5d7e; margin-top: 25px; margin-bottom: 15px;">Tecnologías utilizadas:</h4>
+                <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                    <span class="badge badge-html" style="font-size: 14px; padding: 8px 16px;">HTML5</span>
+                    <span class="badge badge-css"
+                        style="font-size: 14px; padding: 8px 16px; background: #4a90e2;">CSS3</span>
+                    <span class="badge"
+                        style="font-size: 14px; padding: 8px 16px; background: #f7dc6f; color: #333;">JavaScript</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    </div>
+    </div>
+
+
+    </div>
+
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-info">
+                <h3>Luis Fernando Hernández Medina</h3>
+                <p><strong>Email:</strong> <a href="mailto:hdzl8194@gmail.com">hdzl8194@gmail.com</a></p>
+                <p><strong>Materia:</strong> Aplicaciones Web</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 Proyecto Final - Aplicaciones Web. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
